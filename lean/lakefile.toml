@@ -1,0 +1,11 @@
+name = "StrongRees"
+version = "0.1.0"
+defaultTargets = ["StrongRees", "AuditAxioms"]
+
+[[lean_lib]]
+name = "StrongRees"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "AuditAxioms"
+moreLeanArgs = ["-DwarningAsError=true"]

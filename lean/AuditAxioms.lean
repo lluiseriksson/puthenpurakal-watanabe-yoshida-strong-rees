@@ -1,0 +1,11 @@
+import StrongRees
+
+#print axioms StrongRees.srp_powers_strict_mono
+#print axioms StrongRees.sufficient_criterion_star
+#print axioms StrongRees.pullback_srp_iff
+#print axioms StrongRees.veronese_plucker_syzygy_S1
+#print axioms StrongRees.veronese_lifting_identity
+#print axioms StrongRees.veronese_telescoping_sum
+#print axioms StrongRees.mixed_char_hankel_minor_vanishes
+#print axioms StrongRees.anisotropic_ternary_sum_squares
+#print axioms StrongRees.hilbert_associativity_collapse
