@@ -628,7 +628,7 @@ $6$ & $3$ & $105$ & $105$ & $105$ & $105$ & $105$ \\
 
 \begin{table}[htbp]
 \centering
-\footnotesize
+\scriptsize
 \setlength{\tabcolsep}{3pt}
 \caption{Exact invariants of representative complete counterexamples from Families~I, II, and III (Theorem~\ref{thm:counterexamples}), all satisfying $(\star)$ yet failing the unqualified conclusion of \cite[Conjecture~6.2]{PWY}.}
 \label{tab:families}
@@ -663,7 +663,7 @@ provides finite computational cross-checks (run under Python~3.12 with \texttt{s
 
 \subsection{Artifact Inventory, Exact Commands, and Finite Verified Ranges}
 
-Table~\ref{tab:artifacts} documents each script, its command line, and its exact finite scope. In \texttt{verify/verify\_zero\_float.py}, the AST zero-float triple $(0, 0, 0)$ counts float literals, \texttt{float}/\texttt{evalf} calls, and floating-point module imports in the script's own abstract syntax tree. The $2{,}080$ checked Veronese monomial ideals $I$ (satisfying $\m^{n+1} \subseteq I \subseteq \m^n$ for $r \in \{1,2,3,4\}$ and $n \in \{1,2,3\}$, with degree-$n$ layer size $L = rn + 1$) consist of all $2^L - 1$ nonempty subsets of the degree-$n$ layer whenever $L \le 12$ ($r = 1$: $3 + 7 + 15 = 25$; $r = 2$: $7 + 31 + 127 = 165$; $r = 3$: $15 + 127 + 1023 = 1165$; $r = 4, n \in \{1,2\}$: $31 + 511 = 542$), together with all subsets of sizes $\{1, 2, 11, 12, 13\}$ at $(r, n) = (4, 3)$ where $L = 13$:
+Table~\ref{tab:artifacts} documents each script, its command line, and its exact finite scope. In \texttt{verify/verify\_zero\_float.py}, the AST zero-float triple $(0, 0, 0)$ counts float literals, \texttt{float}/\texttt{evalf} calls, and floating-point imports in the script's abstract syntax tree. The $2{,}080$ checked Veronese monomial ideals $I$ (satisfying $\m^{n+1} \subseteq I \subseteq \m^n$ for $r \in \{1,2,3,4\}$ and $n \in \{1,2,3\}$, with degree-$n$ layer size $L = rn + 1$) consist of all $2^L - 1$ nonempty subsets of the degree-$n$ layer whenever $L \le 12$ ($r = 1$: $3 + 7 + 15 = 25$; $r = 2$: $7 + 31 + 127 = 165$; $r = 3$: $15 + 127 + 1023 = 1165$; $r = 4, n \in \{1,2\}$: $31 + 511 = 542$), together with all subsets of sizes $\{1, 2, 11, 12, 13\}$ at $(r, n) = (4, 3)$ where $L = 13$:
 \[
   \binom{13}{1} + \binom{13}{2} + \binom{13}{11} + \binom{13}{12} + \binom{13}{13} = 183, \qquad 25 + 165 + 1165 + 542 + 183 = 2{,}080.
 \]
