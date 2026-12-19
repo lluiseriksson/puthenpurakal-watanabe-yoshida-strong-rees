@@ -4,9 +4,10 @@
     0,
     0
   ],
-  "non_cm_monomial_witnesses": [
+  "monomial_witnesses": [
     {
       "name": "k[[s^2,s^3,st,t]]",
+      "cm_label": "non-CM",
       "mu_powers": [
         4,
         6,
@@ -28,6 +29,7 @@
     },
     {
       "name": "k[[s^2,st,t^2,s^3]]",
+      "cm_label": "CM",
       "mu_powers": [
         4,
         8,
@@ -49,6 +51,7 @@
     },
     {
       "name": "k[[s^3,s^4,s^5,st,s^2t,t]]",
+      "cm_label": "non-CM",
       "mu_powers": [
         6,
         9,
@@ -70,6 +73,7 @@
     },
     {
       "name": "k[[s^4,s^3t,st^3,t^4]]",
+      "cm_label": "non-CM",
       "mu_powers": [
         4,
         9,
@@ -91,6 +95,7 @@
     },
     {
       "name": "k[[s^3,s^2t,t^3]]",
+      "cm_label": "CM",
       "mu_powers": [
         3,
         6,
@@ -112,6 +117,7 @@
     },
     {
       "name": "k[[s^2,s^3,s^2t,t^2,t^3,st^2]]",
+      "cm_label": "non-CM",
       "mu_powers": [
         6,
         12,

@@ -54,9 +54,9 @@
 \begin{document}
 
 \begin{abstract}
-Let $(A,\m)$ be a Noetherian local ring of Krull dimension $d \ge 2$ with residue field $k = A/\m$ and associated graded ring $G(\m) = \bigoplus_{n \ge 0} \m^n/\m^{n+1}$. An $\m$-primary ideal $I \subseteq A$ satisfies the \emph{strong Rees property} (SRP) if $\mu(J) < \mu(I)$ for every ideal $J \supsetneq I$, where $\mu(\cdot)$ denotes the minimal number of generators. Write $(\star)$ for the condition that the $\m$-primary ideals of $A$ satisfying SRP are precisely the powers $\{\m^n : n \ge 1\}$. Puthenpurakal, Watanabe, and Yoshida (\emph{J. Algebra} 571 (2021), 297-315; arXiv:1708.06090, Conjecture 6.2) conjectured that $(\star)$ implies $\dim A = 2$ and that either $A$ is a regular local ring or its completion satisfies $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some integer $r \ge 1$.
+Let $(A,\m)$ be a Noetherian local ring of Krull dimension $d \ge 2$ with residue field $k = A/\m$ and associated graded ring $G(\m) = \bigoplus_{n \ge 0} \m^n/\m^{n+1}$. An $\m$-primary ideal $I \subseteq A$ satisfies the \emph{strong Rees property} (SRP) if $\mu(J) < \mu(I)$ for every ideal $J \supsetneq I$, where $\mu(\cdot)$ denotes the minimal number of generators. Puthenpurakal, Watanabe, and Yoshida (\emph{J. Algebra} 571 (2021), 297-315; arXiv:1708.06090, Conjecture~6.2) conjectured that if the powers $\m^n$ ($n \ge 1$) are the only $\m$-primary ideals of $A$ with SRP (a condition we show is equivalent to the exact equality $(\star)$ that $\{\text{SRP ideals}\} = \{\m^n : n \ge 1\}$), then $\dim A = 2$ and either $A$ is regular or $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some $r \ge 1$.
 
-We completely resolve this conjecture across all dimensions, characteristics, and residue fields. First, unconditionally (with no Cohen-Macaulay, normality, characteristic, or residue-field assumptions), Theorem~\ref{thm:unconditional} proves that $(\star)$ forces $\dim A = 2$, that both $A$ and $\hat{A}$ are integral domains (so $A$ is analytically irreducible), that $\depth G(\m) \ge 1$, and that $\dim_k (G(\m)/P)_1 \ge e(A) + 1$ for every associated prime $P \in \Ass(G(\m))$. Second, Theorem~\ref{thm:sufficient} establishes a general sufficient criterion: any $2$-dimensional Noetherian local ring (over an arbitrary residue field and in equal or mixed characteristic) whose associated graded ring $G(\m)$ is a $2$-dimensional Cohen-Macaulay integral domain of maximal embedding dimension $\mu(\m) = e(A) + 1$ satisfies $\mu(I) \le \ord(I)\,e(A) + 1 = \mu(\m^{\ord(I)})$ for all $\m$-primary ideals $I \subseteq \m$, and hence satisfies $(\star)$. Third, for any Noetherian local ring $(A,\m)$ of dimension $d \ge 2$ with \emph{algebraically closed} residue field $k = \overline{k}$ (with no Cohen-Macaulay or normality hypothesis), Theorem~\ref{thm:main-algclosed}(a) proves that $(\star)$ holds if and only if $\dim A = 2$ and $G(\m) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$ for $r = e(A) \ge 1$ (so $G(\m)$, $A$, and $\hat{A}$ are automatically Cohen-Macaulay and normal); if in addition $A$ is \emph{equicharacteristic}, Theorem~\ref{thm:main-algclosed}(b) proves that $(\star)$ holds if and only if $\dim A = 2$ and $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some $r \ge 1$, via an elementary characteristic-free formal rigidity proof (Theorem~\ref{thm:rigidity}). Finally, Theorem~\ref{thm:counterexamples} disproves the unqualified conjecture and demonstrates that every added hypothesis is sharp by constructing three infinite families of counterexamples satisfying $(\star)$: (I) non-Cohen-Macaulay pullback domains $A = k + \n \subset S$ of depth $1$ over every non-algebraically-closed field $k$ (including $\mathbb{R}$, $\mathbb{Q}$, and finite fields $\mathbb{F}_q$); (II) normal Cohen-Macaulay Brauer-Severi cones over pointless conics (such as $k[[x,y,z]]/(x^2+y^2+z^2)$ over $\mathbb{R}$ or $\mathbb{Q}$); and (III) mixed-characteristic normal Cohen-Macaulay Veronese domains $A_{p,r}$ of characteristic $0$ with algebraically closed residue field $k = \overline{\mathbb{F}}_p$ for every prime $p$ and every $r \ge 2$.
+We resolve this conjecture completely. Unconditionally (with no Cohen-Macaulay, normality, characteristic, or residue-field assumptions), Theorem~\ref{thm:unconditional} proves that $(\star)$ forces $\dim A = 2$, analytic irreducibility ($A$ and $\hat{A}$ are domains), $\depth G(\m) \ge 1$, and $\dim_k (G(\m)/P)_1 \ge e(A) + 1$ for every $P \in \Ass(G(\m))$. Theorem~\ref{thm:sufficient} shows conversely that any $2$-dimensional Noetherian local ring (over any residue field, in equal or mixed characteristic) whose associated graded ring $G(\m)$ is a $2$-dimensional Cohen-Macaulay integral domain of maximal embedding dimension $\mu(\m) = e(A) + 1$ satisfies $(\star)$. For any Noetherian local ring $(A,\m)$ of dimension $d \ge 2$ with \emph{algebraically closed} residue field $k = \overline{k}$ (with no Cohen-Macaulay or normality assumption), Theorem~\ref{thm:main-algclosed} proves that $(\star)$ holds if and only if $\dim A = 2$ and $G(\m) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$ for $r = e(A) \ge 1$ (forcing Cohen-Macaulayness and normality automatically), and under \emph{equicharacteristic} if and only if $\dim A = 2$ and $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some $r \ge 1$, via an elementary characteristic-free formal rigidity proof (Theorem~\ref{thm:rigidity}). Finally, Theorem~\ref{thm:counterexamples} disproves the unqualified conjecture and shows that neither the algebraically closed residue-field hypothesis nor the equicharacteristic hypothesis can be omitted in the universal classification, via three infinite families of counterexamples satisfying $(\star)$: (I) non-Cohen-Macaulay pullback domains $A = \pi^{-1}(k) \subset S$ of depth $1$ over every non-algebraically-closed field $k$; (II) normal Cohen-Macaulay Brauer-Severi cones over pointless conics (such as $k[[x,y,z]]/(x^2+y^2+z^2)$ over $\mathbb{R}$ or $\mathbb{Q}$); and (III) mixed-characteristic normal Cohen-Macaulay Veronese domains $A_{p,r}$ of characteristic $0$ with $k = \overline{\mathbb{F}}_p$ for every prime $p$ and every $r \ge 2$.
 \end{abstract}
 
 \maketitle
@@ -75,15 +75,15 @@ Puthenpurakal, Watanabe, and Yoshida proved that $\m^\ell$ has SRP for all $\ell
 \textbf{Conjecture 6.2 of \cite{PWY}.} \emph{Let $(A,\m)$ be a Noetherian local ring of dimension $d \ge 2$. If the powers $\m^n$ ($n \ge 1$) are the only $\m$-primary ideals of $A$ satisfying the strong Rees property, then $\dim A = 2$ and either $A$ is a regular local ring or $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some integer $r \ge 1$.}
 \end{quote}
 
-Throughout this paper, we abbreviate the defining hypothesis of Conjecture~6.2 for a Noetherian local ring $(A,\m)$ of dimension $d \ge 2$ as condition $(\star)$:
+Throughout this paper, we formulate the defining hypothesis of Conjecture~6.2 for a Noetherian local ring $(A,\m)$ of dimension $d \ge 2$ as condition $(\star)$:
 \[
   (\star): \qquad \{ I \subseteq A \text{ an } \m\text{-primary ideal with SRP} \} = \{ \m^n : n \ge 1 \}.
 \]
-Notice that in the equicharacteristic case, the regular local ring case $\hat{A} \cong k[[X, Y]]$ is simply the $r = 1$ instance of $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$.
+In Lemma~\ref{lem:equiv-readings} we verify that for every Noetherian local ring of dimension $d \ge 2$, the seemingly weaker one-way implication (every $\m$-primary ideal with SRP equals $\m^n$ for some $n \ge 1$) is equivalent to the exact equality $(\star)$. Thus there is no ambiguity between the two readings of Conjecture~6.2.
 
 \subsection{Main Results}
 
-We settle Conjecture~6.2 of \cite{PWY} completely, establishing both its exact range of validity (without any prior Cohen-Macaulay or normality assumption) and three sharp infinite counterexample families showing that neither the algebraically closed residue-field hypothesis nor the equicharacteristic hypothesis can be omitted.
+We settle Conjecture~6.2 of \cite{PWY}, establishing an affirmative classification under the algebraically closed and equicharacteristic hypotheses (without any prior Cohen-Macaulay or normality assumption) together with three sharp infinite counterexample families showing that neither of those two hypotheses can be omitted in the universal classification (we do not classify all rings satisfying $(\star)$ over arbitrary non-algebraically-closed fields).
 
 \begin{theorem}[Unconditional Structural Consequences of $(\star)$]\label{thm:unconditional}
 Let $(A,\m)$ be any Noetherian local ring of dimension $d \ge 2$ satisfying $(\star)$, with residue field $k = A/\m$ and associated graded ring $G = G(\m)$ (with no Cohen-Macaulay, normality, characteristic, or residue-field assumptions). Then:
@@ -103,7 +103,7 @@ Let $(A,\m)$ be any $2$-dimensional Noetherian local ring (over an arbitrary res
 \end{enumerate}
 \end{theorem}
 
-\begin{theorem}[Complete Resolution over Algebraically Closed Residue Fields]\label{thm:main-algclosed}
+\begin{theorem}[Complete Classification over Algebraically Closed Residue Fields]\label{thm:main-algclosed}
 Let $(A,\m)$ be a Noetherian local ring of dimension $d \ge 2$ with algebraically closed residue field $k = A/\m$ (with no Cohen-Macaulay or normality hypothesis).
 \begin{enumerate}[label=\textup{(\alph*)}]
   \item \emph{(Graded classification, equal or mixed characteristic).} The ring $(A,\m)$ satisfies $(\star)$ if and only if $\dim A = 2$ and
@@ -115,11 +115,11 @@ Let $(A,\m)$ be a Noetherian local ring of dimension $d \ge 2$ with algebraicall
   \[
     \hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]
   \]
-  as complete local $k$-algebras for some integer $r \ge 1$ (where $r = 1$ holds if and only if $A$ is a $2$-dimensional regular local ring).
+  as complete local $k$-algebras for some integer $r \ge 1$ (within this classified family, $r = 1$ holds if and only if $A$ is a $2$-dimensional regular local ring).
 \end{enumerate}
 \end{theorem}
 
-The passage from the associated graded ring in Theorem~\ref{thm:main-algclosed}(a) to the complete local ring in Theorem~\ref{thm:main-algclosed}(b) is provided by an elementary, self-contained formal rigidity theorem valid over every field and in every characteristic (including characteristic $2$ and characteristic dividing $r$), requiring no deformation cohomology.
+The passage from the associated graded ring in Theorem~\ref{thm:main-algclosed}(a) to the complete local ring in Theorem~\ref{thm:main-algclosed}(b) is provided by an elementary formal rigidity theorem valid over every field and in every characteristic (including characteristic $2$ and characteristic dividing $r$), requiring no deformation cohomology.
 
 \begin{theorem}[Characteristic-Free Formal Rigidity of Veronese Cones]\label{thm:rigidity}
 Let $k$ be an arbitrary field (of any characteristic), let $r \ge 1$ be an integer, and let $(A,\m)$ be a complete Noetherian local $k$-algebra with $A/\m = k$ such that $G(\m) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$ as graded $k$-algebras. Then $A \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ as complete local $k$-algebras.
@@ -128,10 +128,10 @@ Let $k$ be an arbitrary field (of any characteristic), let $r \ge 1$ be an integ
 Finally, we show that the literal unqualified statement of \cite[Conjecture~6.2]{PWY} fails whenever either the algebraically closed residue-field assumption or the equicharacteristic assumption is dropped, in three structurally distinct ways.
 
 \begin{theorem}[Disproof of the Unqualified Conjecture: Three Sharp Counterexample Families]\label{thm:counterexamples}
-Condition $(\star)$ admits three infinite families of $2$-dimensional complete local integral domains that are neither regular nor isomorphic (even after completion) to $k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for any $r \ge 1$:
+Condition $(\star)$ admits three infinite families of $2$-dimensional Noetherian local integral domains (including complete domains in every family) that are neither regular nor isomorphic (even after completion) to $k[[X^s, X^{s-1}Y, \dots, Y^s]]$ for any $s \ge 1$:
 \begin{enumerate}[label=\textup{(\alph*)}]
-  \item \emph{(Family I: non-Cohen-Macaulay pullback domains over every non-algebraically-closed field $k$).} Let $L/k$ be any finite field extension of degree $m = [L : k] \ge 2$ (for example, $\mathbb{C}/\mathbb{R}$, $\mathbb{Q}(\sqrt{2})/\mathbb{Q}$, or $\mathbb{F}_{q^m}/\mathbb{F}_q$), and let $(S,\n)$ be any $2$-dimensional Noetherian local ring with residue field $S/\n = L$ satisfying $(\star)$ and $\depth S = 2$ (for example, $S = L[[X^r, X^{r-1}Y, \dots, Y^r]]$ for any $r \ge 1$). Then the subring $A := k + \n \subset S$ is a $2$-dimensional Noetherian local integral domain (complete if $S$ is complete) with maximal ideal $\m = \n$, residue field $A/\m = k$, $\depth A = \depth G(\m) = 1$, $e(A) = m\,e(S)$, and $\mu_A(\m^n) = m\,\mu_S(\n^n)$ for all $n \ge 1$. Moreover, $(A,\m)$ satisfies $(\star)$, yet $A$ is neither Cohen-Macaulay nor normal, and $\hat{A} \not\cong k[[X^s, \dots, Y^s]]$ for all $s \ge 1$.
-  \item \emph{(Family II: normal Cohen-Macaulay Brauer-Severi cones over fields admitting a pointless conic).} Let $k$ be any field admitting a smooth projective conic $C = \Proj(k[x,y,z]/(q)) \subset \mathbb{P}^2_k$ with $C(k) = \emptyset$ (for example, $q = x^2 + y^2 + z^2$ over $k = \mathbb{R}$ or $k = \mathbb{Q}$), and let $r \ge 1$ be any integer. Let $R^{(r)} := (k[x,y,z]/(q))^{(r)}$ be the $r$-th Veronese subring of $k[x,y,z]/(q)$, and let $A^{(r)}$ be its completion at the homogeneous maximal ideal. Then $A^{(r)}$ is a $2$-dimensional complete normal Cohen-Macaulay local domain with residue field $k$, $e(A^{(r)}) = 2r$, and $\mu(\m_{A^{(r)}}) = 2r + 1$ (and for $r = 1$, $A^{(1)} = k[[x,y,z]]/(q)$ is Gorenstein). Moreover, $A^{(r)}$ satisfies $(\star)$, yet $A^{(r)} \not\cong k[[X^s, \dots, Y^s]]$ for all $s \ge 1$.
+  \item \emph{(Family I: non-Cohen-Macaulay pullback domains over every non-algebraically-closed field $k$).} Let $L/k$ be any finite field extension of degree $m = [L : k] \ge 2$ (for example, $\mathbb{C}/\mathbb{R}$, $\mathbb{Q}(\sqrt{2})/\mathbb{Q}$, or $\mathbb{F}_{q^m}/\mathbb{F}_q$), and let $(S,\n)$ be any $2$-dimensional Noetherian local ring with canonical residue map $\pi : S \twoheadrightarrow S/\n = L$ satisfying $(\star)$ and $\depth S = 2$ (for example, the complete subfamily $S = L[[X^r, X^{r-1}Y, \dots, Y^r]]$ for any $r \ge 1$, or mixed-characteristic complete regular rings such as $S = W(L)[[T]]$). Then the pullback subring $A := \pi^{-1}(k) \subset S$ (which equals $k + \n$ whenever $S$ contains a coefficient field $L$) is a $2$-dimensional Noetherian local integral domain, complete whenever $S$ is complete, with maximal ideal $\m = \n$, residue field $A/\m = k$, $\depth A = \depth G(\m) = 1$, $e(A) = m\,e(S)$, and $\mu_A(\m^n) = m\,\mu_S(\n^n)$ for all $n \ge 1$. Moreover, $(A,\m)$ satisfies $(\star)$, yet $A$ is neither Cohen-Macaulay nor normal, and $\hat{A} \not\cong k[[X^s, \dots, Y^s]]$ for all $s \ge 1$.
+  \item \emph{(Family II: normal Cohen-Macaulay Brauer-Severi cones over fields admitting a pointless conic).} Let $k$ be any field admitting a smooth projective conic $C = \Proj(k[x,y,z]/(q)) \subset \mathbb{P}^2_k$ with $C(k) = \emptyset$ (for example, $q = x^2 + y^2 + z^2$ over $k = \mathbb{R}$ or $k = \mathbb{Q}$), and let $r \ge 1$ be any integer. Let $R^{(r)} := (k[x,y,z]/(q))^{(r)}$ be the $r$-th Veronese subring of $k[x,y,z]/(q)$, and let $A^{(r)}$ be its completion at the homogeneous maximal ideal. Then $A^{(r)}$ is a $2$-dimensional complete normal Cohen-Macaulay local domain with residue field $k$, $e(A^{(r)}) = 2r$, and $\mu(\m_{A^{(r)}}) = 2r + 1$ (and for $r = 1$, $A^{(1)} = k[[x,y,z]]/(q)$ is Gorenstein). Moreover, $A^{(r)}$ satisfies $(\star)$, yet $A^{(r)} \not\cong k[[X^s, \dots, Y^s]]$ (as abstract rings) for all $s \ge 1$.
   \item \emph{(Family III: mixed-characteristic normal Cohen-Macaulay Veronese domains with algebraically closed residue field).} Let $k$ be any algebraically closed field of characteristic $p > 0$, let $(V,(p))$ be any complete unramified discrete valuation ring with residue field $k$ (for example, $V = W(k)$), and let $r \ge 2$ be any integer. Let
   \[
     A_{p,r} := V[[y_1, \dots, y_r]] \Big/ I_2\!\begin{pmatrix} p & y_1 & \cdots & y_{r-1} \\ y_1 & y_2 & \cdots & y_r \end{pmatrix}.
@@ -142,11 +142,11 @@ Condition $(\star)$ admits three infinite families of $2$-dimensional complete l
 
 \subsection{Outline of the Paper}
 
-Section~\ref{sec:unconditional} proves Theorem~\ref{thm:unconditional} by combining the SRP-maximality lemma \cite[Lemma~2.8]{PWY} with exact length formulas for ideals of the form $(x) + \m^N$. Section~\ref{sec:sufficient} proves the general sufficient criterion (Theorem~\ref{thm:sufficient}). Section~\ref{sec:algclosed} proves Theorem~\ref{thm:main-algclosed}(a) via a self-contained characteristic-free curve-of-minimal-degree argument and the associativity formula. Section~\ref{sec:rigidity} proves Theorem~\ref{thm:rigidity} (and hence Theorem~\ref{thm:main-algclosed}(b)) by an explicit UFD syzygy-lifting algorithm in $k[X,Y]$. Section~\ref{sec:counterexamples} constructs and verifies the three counterexample families of Theorem~\ref{thm:counterexamples}, together with concrete numerical tables comparing rings that satisfy and fail $(\star)$. Section~\ref{sec:conclusion} summarizes the classification, and Appendix~\ref{app:repro} documents the accompanying zero-float computational checks, adversarial test suite, and pure-Init Lean~4.36.0 formalization.
+Section~\ref{sec:unconditional} establishes the equivalence of the implication and equality readings of Conjecture~6.2 and proves Theorem~\ref{thm:unconditional}. Section~\ref{sec:sufficient} proves the general sufficient criterion (Theorem~\ref{thm:sufficient}). Section~\ref{sec:algclosed} proves Theorem~\ref{thm:main-algclosed}(a) via an elementary characteristic-free curve-of-minimal-degree argument and the associativity formula. Section~\ref{sec:rigidity} proves Theorem~\ref{thm:rigidity} (and hence Theorem~\ref{thm:main-algclosed}(b)) by an explicit UFD syzygy-lifting algorithm in $k[X,Y]$. Section~\ref{sec:counterexamples} constructs and verifies the three counterexample families of Theorem~\ref{thm:counterexamples}, together with concrete numerical tables comparing rings that satisfy and fail $(\star)$. Section~\ref{sec:conclusion} summarizes the resolution, and Appendix~\ref{app:repro} documents the accompanying supplementary computational checks, adversarial test suite, and pure-Init Lean~4.36.0 formalization.
 
 \section{Unconditional Structural Consequences of \texorpdfstring{$(\star)$}{(*)}}\label{sec:unconditional}
 
-We begin by recalling two fundamental properties of SRP from \cite{PWY} and deriving an exact formula for $\mu((x) + \m^N)$.
+We begin by recalling the SRP-maximality lemma of \cite{PWY}, proving the equivalence of the implication and equality formulations of Conjecture~6.2, and deriving exact generator-count formulas for ideals of the form $(x) + \m^N$.
 
 \begin{lemma}[SRP-Maximality and Order Bound; cf.\ {\cite[Lemma~2.8]{PWY}}]\label{lem:order-bound}
 Let $(A,\m)$ be a Noetherian local ring of dimension $d \ge 2$.
@@ -163,6 +163,27 @@ Let $(A,\m)$ be a Noetherian local ring of dimension $d \ge 2$.
 (a) Let $\mathcal{F} := \{ J : K \subseteq J \subseteq \m \}$. Because $K$ is $\m$-primary, the ideal $\m K$ is also $\m$-primary, so $\ell_A(\m/\m K) < \infty$. Every $J \in \mathcal{F}$ satisfies $\m K \subseteq \m J \subseteq J \subseteq \m$, whence $\mu(J) = \ell_A(J/\m J) \le \ell_A(\m/\m K) < \infty$. Therefore $\{\mu(J) : J \in \mathcal{F}\}$ is a nonempty bounded set of positive integers, attaining a maximum $M := \max_{J \in \mathcal{F}} \mu(J) \ge \mu(K)$. Since $A$ is Noetherian, the nonempty family $\{J \in \mathcal{F} : \mu(J) = M\}$ possesses a maximal element $I$ with respect to inclusion. Now let $J \supsetneq I$ be any ideal of $A$. If $J \subseteq \m$, then $J \in \mathcal{F}$ and maximality of $I$ gives $\mu(J) < M = \mu(I)$. If $J = A$, then $\mu(J) = 1 < 2 \le d \le \mu(\m) \le M = \mu(I)$ because $\m \in \mathcal{F}$ and $d \ge 2$. Hence $I$ has SRP and $\mu(I) = M \ge \mu(K)$.
 
 (b) For every $n \ge 1$, the containment $\m^n \supsetneq \m^{n+1}$ is strict by Nakayama's Lemma (since $\dim A \ge 2$), so SRP of $\m^{n+1}$ yields $\mu(\m^n) < \mu(\m^{n+1})$. Now let $K \subseteq \m$ be an $\m$-primary ideal with $n = \ord(K) \ge 1$. By part~(a) and condition $(\star)$, there exists $r \ge 1$ such that $K \subseteq \m^r$ and $\mu(K) \le \mu(\m^r)$. Since $K \not\subseteq \m^{n+1}$, we must have $r \le n$. By strict monotonicity of $j \mapsto \mu(\m^j)$, we conclude $\mu(K) \le \mu(\m^r) \le \mu(\m^n)$.
+\end{proof}
+
+\begin{lemma}[Equivalence of Implication and Equality Formulations]\label{lem:equiv-readings}
+Let $(A,\m)$ be a Noetherian local ring of dimension $d \ge 2$. If every $\m$-primary ideal of $A$ satisfying SRP is of the form $\m^n$ for some integer $n \ge 1$, then every power $\m^n$ ($n \ge 1$) satisfies SRP, so $(A,\m)$ satisfies $(\star)$.
+\end{lemma}
+
+\begin{proof}
+Write $H(n) := \dim_k G_n = \mu(\m^n)$ and $M(n) := \max_{1 \le j \le n} H(j)$ for $n \ge 1$. Under the implication hypothesis, Lemma~\ref{lem:order-bound}(a) ensures that every $\m$-primary ideal $K \subseteq \m$ with $\ord(K) = n \ge 1$ is contained in some SRP ideal $\m^r$ with $1 \le r \le n$ and $\mu(K) \le H(r) \le M(n)$.
+
+Set $T := H^0_{G_+}(G) = \bigoplus_{n \ge 0} T_n$ and $B := G/T$. Since $T$ has finite length and $\dim G = d \ge 2$, we have $T_0 = 0$ (else $G_+$ would be nilpotent, contradicting $\dim G \ge 2$), $\dim B = d \ge 2$, and $\depth B \ge 1$. Extending scalars to $k(t)$ and choosing a $(B \otimes_k k(t))$-regular linear form $y$ yields a standard graded quotient $(B \otimes_k k(t))/(y)$ of dimension $d - 1 \ge 1$, which is therefore nonzero in every degree $n \ge 0$. Hence $H_B(n+1) - H_B(n) \ge 1$, so $H_B(n+1) > H_B(n)$ for all $n \ge 0$.
+
+We prove by induction on $n \ge 1$ that $T_n = 0$ and $H(n) = H_B(n)$. Fix $n \ge 1$ and assume $T_j = 0$ (hence $H(j) = H_B(j)$) for all $1 \le j < n$. Since $H_B$ is strictly increasing, for every $1 \le j < n$ we have $H(j) = H_B(j) < H_B(n) \le H_B(n) + \dim_k T_n = H(n)$, so $H(n) = M(n)$. Suppose for contradiction that $T_n \neq 0$, and let $K \subseteq \m^n$ be the preimage of $T_n$ under $\m^n \twoheadrightarrow G_n$. Then $\m^{n+1} \subsetneq K \subseteq \m^n$, so $K$ is $\m$-primary with $\ord(K) = n$. Moreover $\m^{n+2} = \m\cdot\m^{n+1} \subseteq \m K \subseteq \m^{n+1}$, and $\m K / \m^{n+2} = G_1 T_n \subseteq T_{n+1}$. Therefore
+\begin{align*}
+  \mu(K) &= \ell_A(K/\m^{n+1}) + \ell_A(\m^{n+1}/\m K) \\
+         &= \dim_k T_n + H(n+1) - \dim_k(G_1 T_n) \\
+         &\ge \dim_k T_n + \bigl(H(n+1) - \dim_k T_{n+1}\bigr) \\
+         &= \dim_k T_n + H_B(n+1) > \dim_k T_n + H_B(n) = H(n) = M(n),
+\end{align*}
+contradicting $\mu(K) \le M(n)$. Thus $T_n = 0$ and $H(n) = H_B(n)$ for all $n \ge 1$, so $H(n)$ is strictly increasing and $M(n) = H(n)$.
+
+Finally, for any $n \ge 1$ and any ideal $J \supsetneq \m^n$: if $J = A$, then $\mu(J) = 1 < 2 \le d \le H(1) \le H(n)$; if $J \subseteq \m$, then $r := \ord(J) \le n - 1$, whence $\mu(J) \le M(r) = H(r) < H(n) = \mu(\m^n)$. Hence every $\m^n$ ($n \ge 1$) has SRP.
 \end{proof}
 
 \begin{lemma}[Exact Generator Counts for $(x) + \m^N$]\label{lem:x-plus-mN}
@@ -198,7 +219,7 @@ Let $(A,\m)$ be a Noetherian local ring of dimension $d \ge 1$ and let $(\hat{A}
 \end{lemma}
 
 \begin{proof}
-The maps $I \mapsto I\hat{A}$ and $J \mapsto J \cap A$ define an inclusion-preserving bijection between the set of $\m$-primary ideals of $A$ and the set of $\hat{\m}$-primary ideals of $\hat{A}$ (because $A/I \cong \hat{A}/I\hat{A}$ for every $\m$-primary ideal $I$, and every $\hat{\m}$-primary ideal $J$ contains $\hat{\m}^N$ for some $N$, so $J = (J \cap A)\hat{A}$). Under this bijection, $\m^n$ corresponds to $\hat{\m}^n$ for every $n \ge 1$, and faithful flatness preserves minimal generator counts: $\mu_{\hat{A}}(I\hat{A}) = \ell_{\hat{A}}(I\hat{A}/\hat{\m}I\hat{A}) = \ell_A(I/\m I) = \mu_A(I)$. Since SRP depends solely on inclusions and minimal generator counts among $\m$-primary ideals (plus the unit ideal $A$, which has $\mu(A) = 1 = \mu(\hat{A})$), $(\star)$ holds in $A$ if and only if it holds in $\hat{A}$.
+The maps $I \mapsto I\hat{A}$ and $J \mapsto J \cap A$ define an inclusion-preserving bijection between the set of $\m$-primary ideals of $A$ and the set of $\hat{\m}$-primary ideals of $\hat{A}$ (because $A/I \cong \hat{A}/I\hat{A}$ for every $\m$-primary ideal $I$, and every $\hat{\m}$-primary ideal $J$ contains $\hat{\m}^N$ for some $N$, so $J = (J \cap A)\hat{A}$). Under this bijection, $\m^n$ corresponds to $\hat{\m}^n$ for every $n \ge 1$, and faithful flatness preserves minimal generator counts: $\mu_{\hat{A}}(I\hat{A}) = \ell_{\hat{A}}(I\hat{A}/\hat{\m}I\hat{A}) = \ell_A(I/\m I) = \mu_A(I)$. Since SRP depends solely on inclusions and minimal generator counts among $\m$-primary ideals (together with the unit ideal, which has $\mu(A) = 1 = \mu(\hat{A})$), $(\star)$ holds in $A$ if and only if it holds in $\hat{A}$.
 \end{proof}
 
 We can now prove Theorem~\ref{thm:unconditional}.
@@ -218,11 +239,11 @@ By the Hilbert-Samuel theorem applied to $(\bar{A}, \bar{\m})$, the function $N 
 \]
 On the other hand, since $x \in \p$, the surjection $\bar{A} = A/(x) \twoheadrightarrow A/\p$ implies $\dim \bar{A} \ge \dim(A/\p) = 2$. Hence $\mu(\bar{\m}^N)$ grows asymptotically as a polynomial of degree $\dim \bar{A} - 1 \ge 1$ with positive leading coefficient, contradicting its boundedness by $\mu(\m^n) - 1$. Therefore $\p = (0)$, so $(0)$ is a prime ideal and $A$ is an integral domain.
 
-\emph{Proof of (c).} Since $A$ is a $2$-dimensional integral domain by (a) and (b), $\depth A \ge 1$. For $\depth G \ge 1$, this follows from \cite[Proposition~3.9]{PWY}; we include the four-line self-contained proof for completeness. Suppose $\depth G = 0$. Since $G = \bigoplus_{n \ge 0} G_n$ is a standard graded Noetherian $k$-algebra with homogeneous maximal ideal $G_+ = \bigoplus_{n \ge 1} G_n$, there exists a nonzero homogeneous element $z^* \in G_d$ ($d \ge 0$) with $G_1 \cdot z^* = 0$. If $d = 0$, then $G_1 = 0$, so $\m = \m^2$ and $\m = 0$ by Nakayama's Lemma, contradicting $\dim A = 2$. Thus $d \ge 1$. Lifting $z^*$ to $z \in \m^d \setminus \m^{d+1}$, the condition $G_1 \cdot z^* = 0$ means $z\m \subseteq \m^{d+2}$. Setting $J := (z) + \m^{d+1} \supsetneq \m^{d+1}$, we have $\m J = z\m + \m^{d+2} = \m^{d+2}$, so
+\emph{Proof of (c).} Since $A$ is a $2$-dimensional integral domain by (a) and (b), $\depth A \ge 1$. For $\depth G \ge 1$, this follows from \cite[Proposition~3.9]{PWY} (and also from Lemma~\ref{lem:equiv-readings}, which shows $H^0_{G_+}(G) = 0$); we include the direct four-line proof for completeness. Suppose $\depth G = 0$. Since $G = \bigoplus_{n \ge 0} G_n$ is a standard graded Noetherian $k$-algebra with homogeneous maximal ideal $G_+ = \bigoplus_{n \ge 1} G_n$, there exists a nonzero homogeneous element $z^* \in G_m$ ($m \ge 0$) with $G_1 \cdot z^* = 0$. If $m = 0$, then $G_1 = 0$, so $\m = \m^2$ and $\m = 0$ by Nakayama's Lemma, contradicting $\dim A = 2$. Thus $m \ge 1$. Lifting $z^*$ to $z \in \m^m \setminus \m^{m+1}$, the condition $G_1 \cdot z^* = 0$ means $z\m \subseteq \m^{m+2}$. Setting $J := (z) + \m^{m+1} \supsetneq \m^{m+1}$, we have $\m J = z\m + \m^{m+2} = \m^{m+2}$, so
 \[
-  \mu(J) = \ell_A(J/\m^{d+2}) = \ell_A(J/\m^{d+1}) + \ell_A(\m^{d+1}/\m^{d+2}) = 1 + \mu(\m^{d+1}) > \mu(\m^{d+1}),
+  \mu(J) = \ell_A(J/\m^{m+2}) = \ell_A(J/\m^{m+1}) + \ell_A(\m^{m+1}/\m^{m+2}) = 1 + \mu(\m^{m+1}) > \mu(\m^{m+1}),
 \]
-contradicting SRP of $\m^{d+1}$. Hence $\depth G \ge 1$.
+contradicting SRP of $\m^{m+1}$. Hence $\depth G \ge 1$.
 
 \emph{Proof of (d).} Let $P \in \Ass(G)$ be any associated prime of $G$. Since $G$ is $\mathbb{Z}_{\ge 0}$-graded and Noetherian, $P$ is homogeneous and $P = (0 :_G z^*)$ for some nonzero homogeneous element $z^* \in G_{n_0}$ ($n_0 \ge 0$). Because $\depth G \ge 1$ by (c), $P \neq G_+$, so $(G/P)_1 \neq 0$. As $G/P$ is a standard graded integral domain, $(G/P)_m \neq 0$ for every $m \ge 0$, whence the graded submodule $G z^* \cong (G/P)(-n_0)$ is nonzero in every degree $n \ge n_0$. Since $\dim G = \dim A = 2$, the Hilbert function $H_G(n) := \dim_k G_n = \mu(\m^n)$ agrees for all $n \gg 0$ with a linear polynomial $e(A)\,n + c$ (where $e(A) = e(G) \ge 1$). Choose an integer $n \ge \max(n_0, 1)$ large enough that
 \[
@@ -249,7 +270,7 @@ The argument in \cite[Example~2.9]{PWY} for $2$-dimensional regular local rings 
 \begin{proof}[Proof of Theorem~\ref{thm:sufficient}]
 Let $(A,\m)$ be a $2$-dimensional Noetherian local ring whose associated graded ring $G = G(\m)$ is a $2$-dimensional Cohen-Macaulay integral domain of maximal embedding dimension $\mu(\m) = e + 1$, where $e = e(A) = e(G) \ge 1$.
 
-First, we compute the Hilbert function of $G$. Replacing $G$ by $G' := G \otimes_k k(T)$ (which preserves graded dimensions, Cohen-Macaulayness, dimension, and multiplicity while ensuring an infinite residue field), we may choose a $G'$-regular linear form $y \in G'_1$. Then $\overline{G'} := G'/(y)$ is a $1$-dimensional Cohen-Macaulay standard graded $k(T)$-algebra of multiplicity $e$ with $\dim_{k(T)} \overline{G'}_1 = (e + 1) - 1 = e$. Since a $1$-dimensional Cohen-Macaulay standard graded algebra has non-decreasing Hilbert function bounded above by its multiplicity $e$ (as passing modulo a second regular linear form $w \in \overline{G'}_1$ gives an Artinian ring of total length $e$ with degree-$0$ piece of dimension $1$ and degree-$1$ piece of dimension $e - 1$, forcing all higher degrees of $\overline{G'}/(w)$ to vanish), we obtain $\dim_{k(T)} \overline{G'}_m = e$ for all $m \ge 1$. Summing $\dim_k G_m - \dim_k G_{m-1} = \dim_{k(T)} \overline{G'}_m = e$ from $1$ to $n$ yields
+First, we compute the Hilbert function of $G$. Replacing $G$ by $G' := G \otimes_k k(T)$ (which preserves graded dimensions, Cohen-Macaulayness, dimension, and multiplicity while ensuring an infinite residue field), we may choose a $G'$-regular linear form $y \in G'_1$. Then $\overline{G'} := G'/(y)$ is a $1$-dimensional Cohen-Macaulay standard graded $k(T)$-algebra of multiplicity $e$ with $\dim_{k(T)} \overline{G'}_1 = (e + 1) - 1 = e$. Choosing a second regular linear form $w \in \overline{G'}_1$, the Artinian standard graded quotient $\overline{G'}/(w)$ has total length $e$, with degree-$0$ piece of dimension $1$ and degree-$1$ piece of dimension $e - 1$, forcing all higher degrees of $\overline{G'}/(w)$ to vanish. Hence $\dim_{k(T)} \overline{G'}_m = e$ for all $m \ge 1$. Summing $\dim_k G_m - \dim_k G_{m-1} = \dim_{k(T)} \overline{G'}_m = e$ from $1$ to $n$ yields
 \begin{equation}\label{eq:med-hilbert}
   \mu(\m^n) = \dim_k G_n = e\,n + 1 \qquad \text{for all } n \ge 0.
 \end{equation}
@@ -260,7 +281,12 @@ First, we compute the Hilbert function of $G$. Replacing $G$ by $G' := G \otimes
 \]
 Hence $\bar{A}$ is a $1$-dimensional Cohen-Macaulay local ring of multiplicity $e(\bar{A}) = n\,e$.
 
-We claim that every $\bar{\m}$-primary ideal $\bar{I} \subseteq \bar{A}$ satisfies $\mu(\bar{I}) \le e(\bar{A})$. Indeed, passing to the faithfully flat extension $\bar{A}' := \bar{A}[T]_{\bar{\m}[T]}$ (which preserves dimension, Cohen-Macaulayness, minimal generator counts, and multiplicity, and has infinite residue field $k(T)$), the maximal ideal $\bar{\m}'$ admits a principal minimal reduction $(y)$ with $y$ a non-zerodivisor on $\bar{A}'$. From the short exact sequence $0 \to \bar{I}' \to \bar{A}' \to \bar{A}'/\bar{I}' \to 0$ and the isomorphism $\bar{A}'/\bar{I}' \cong y\bar{A}'/y\bar{I}'$ induced by multiplication by the non-zerodivisor $y$, additivity of finite length yields
+We claim that every $\bar{\m}$-primary ideal $\bar{I} \subseteq \bar{A}$ satisfies $\mu(\bar{I}) \le e(\bar{A})$. Indeed, passing to the faithfully flat extension $\bar{A}' := \bar{A}[T]_{\bar{\m}[T]}$ (which preserves dimension, Cohen-Macaulayness, minimal generator counts, and multiplicity, and has infinite residue field $k(T)$), the maximal ideal $\bar{\m}'$ admits a principal minimal reduction $(y)$ with $y$ a non-zerodivisor on $\bar{A}'$. Writing $\bar{I}' := \bar{I}\bar{A}'$, both $\bar{A}'/\bar{I}'$ and $\bar{A}'/y\bar{A}'$ have finite length, and additivity of length on the chains $y\bar{I}' \subseteq \bar{I}' \subseteq \bar{A}'$ and $y\bar{I}' \subseteq y\bar{A}' \subseteq \bar{A}'$ gives
+\begin{align*}
+  \ell_{\bar{A}'}(\bar{A}' / y\bar{I}') &= \ell_{\bar{A}'}(\bar{A}' / \bar{I}') + \ell_{\bar{A}'}(\bar{I}' / y\bar{I}'), \\
+  \ell_{\bar{A}'}(\bar{A}' / y\bar{I}') &= \ell_{\bar{A}'}(\bar{A}' / y\bar{A}') + \ell_{\bar{A}'}(y\bar{A}' / y\bar{I}').
+\end{align*}
+Because multiplication by the non-zerodivisor $y$ induces an isomorphism $\bar{A}'/\bar{I}' \cong y\bar{A}'/y\bar{I}'$, cancelling $\ell_{\bar{A}'}(\bar{A}'/\bar{I}') = \ell_{\bar{A}'}(y\bar{A}'/y\bar{I}')$ yields
 \[
   \ell_{\bar{A}'}(\bar{I}' / y\bar{I}') = \ell_{\bar{A}'}(\bar{A}' / y\bar{A}') = e((y); \bar{A}') = e(\bar{A}') = e(\bar{A}).
 \]
@@ -269,18 +295,18 @@ Since $y\bar{I}' \subseteq \bar{\m}'\bar{I}'$, it follows that $\mu(\bar{I}) = \
   \mu(I) \le 1 + \mu(\bar{I}) \le 1 + n\,e = \mu(\m^n).
 \]
 
-\emph{Proof of (b).} First, fix $n \ge 1$ and let $J \supsetneq \m^n$ be any ideal strictly containing $\m^n$. If $J = A$, then $\mu(J) = 1 < n\,e + 1 = \mu(\m^n)$ since $n \ge 1$ and $e \ge 1$. Otherwise $J \subseteq \m$ is $\m$-primary with $r := \ord(J) \le n - 1$ (since $J \not\subseteq \m^n$). By part (a),
+\emph{Proof of (b).} First, fix $n \ge 1$ and let $J \supsetneq \m^n$ be any ideal strictly containing $\m^n$. If $J = A$, then $\mu(J) = 1 < n\,e + 1 = \mu(\m^n)$ since $n \ge 1$ and $e \ge 1$. Otherwise $J \subseteq \m$ is $\m$-primary with $r := \ord(J) \le n - 1$ (since $J \not\subseteq \m^n$). By part~(a),
 \[
   \mu(J) \le r\,e + 1 \le (n - 1)e + 1 < n\,e + 1 = \mu(\m^n).
 \]
-Hence $\m^n$ has SRP for every $n \ge 1$. Conversely, let $I \subseteq \m$ be an $\m$-primary ideal with $I \neq \m^n$ for all $n \ge 1$. Putting $r = \ord(I) \ge 1$, we have $I \subsetneq \m^r$ and, by part (a), $\mu(\m^r) = r\,e + 1 \ge \mu(I)$. Thus the strict containment $\m^r \supsetneq I$ violates SRP for $I$. Therefore $(A,\m)$ satisfies $(\star)$.
+Hence $\m^n$ has SRP for every $n \ge 1$. Conversely, let $I \subseteq \m$ be an $\m$-primary ideal with $I \neq \m^n$ for all $n \ge 1$. Putting $r = \ord(I) \ge 1$, we have $I \subsetneq \m^r$ and, by part~(a), $\mu(\m^r) = r\,e + 1 \ge \mu(I)$. Thus the strict containment $\m^r \supsetneq I$ violates SRP for $I$. Therefore $(A,\m)$ satisfies $(\star)$.
 \end{proof}
 
 \section{Complete Graded Classification over Algebraically Closed Fields}\label{sec:algclosed}
 
-To prove Theorem~\ref{thm:main-algclosed}(a), we combine Theorem~\ref{thm:unconditional} with a self-contained, characteristic-free proof of the Del Pezzo-Bertini degree-codimension bound and classification of curves of minimal degree \cite{EH}, together with the associativity formula for Hilbert-Samuel multiplicity.
+To prove Theorem~\ref{thm:main-algclosed}(a), we combine Theorem~\ref{thm:unconditional} with an elementary characteristic-free proof of the Del Pezzo-Bertini degree-codimension bound and classification of curves of minimal degree \cite{EH} (using only basic facts on normalization, line bundles on curves, and the associativity formula).
 
-\begin{proposition}[Self-Contained Minimal-Degree Curve Classification in Arbitrary Characteristic]\label{prop:minimal-degree}
+\begin{proposition}[Minimal-Degree Curve Classification in Arbitrary Characteristic]\label{prop:minimal-degree}
 Let $k = \overline{k}$ be an algebraically closed field of arbitrary characteristic, and let $R = \bigoplus_{n \ge 0} R_n$ be a $2$-dimensional standard graded integral domain over $R_0 = k$ with $w := \dim_k R_1$ and multiplicity $e := e(R)$. Then:
 \begin{enumerate}[label=\textup{(\alph*)}]
   \item $e \ge w - 1$;
@@ -322,7 +348,7 @@ Let $(A,\m)$ be a Noetherian local ring such that $G(\m)$ is a normal integral d
 \end{lemma}
 
 \begin{proof}
-Since $G(\m) = G(\hat{\m})$ is an integral domain and $\bigcap_{n \ge 1} \m^n = (0)$, the $\m$-adic order $v(a) := \ord(a)$ satisfies $v(ab) = v(a) + v(b)$ on $\hat{A} \setminus \{0\}$, so $\hat{A}$ (and hence $A \subseteq \hat{A}$) is an integral domain and $v$ extends to a discrete valuation on $\Frac(\hat{A})$. Let $x = a/b \in \Frac(\hat{A})$ ($a, b \in \hat{A}$, $b \neq 0$) be integral over $\hat{A}$, satisfying a monic equation $x^m + c_1 x^{m-1} + \dots + c_m = 0$ with $c_i \in \hat{A}$. Setting $d := b^{m-1} \neq 0$, we have $d x^n \in \hat{A}$ for all $n \ge 0$. Also $v(x) \ge 0$ (else $m\,v(x) < \min_{1 \le i \le m}(v(c_i) + (m-i)v(x))$, impossible). In particular $v(a) \ge v(b)$, and in $\Frac(G(\m))$ the nonzero homogeneous fraction $\xi := a^*/b^*$ of degree $v(a) - v(b) \ge 0$ satisfies $d^*(a^*)^n = (d x^n)^*(b^*)^n$ (by taking initial forms in the identity $d a^n = (d x^n) b^n$ in $\hat{A}$, since $G(\m)$ is an integral domain), hence $d^* \xi^n = (d x^n)^* \in G(\m)$ for all $n \ge 0$. Because $G(\m)$ is Noetherian, the subalgebra $G(\m)[\xi] \subseteq (d^*)^{-1} G(\m)$ is a finitely generated $G(\m)$-module, so $\xi$ is integral over $G(\m)$. Since $G(\m)$ is normal, $\xi \in G(\m)$, whence $a^* = u_0^* b^*$ for some $u_0 \in \hat{A}$ of order $v(a) - v(b)$. Setting $a_1 := a - u_0 b$ gives $v(a_1) > v(a)$ while $a_1/b = x - u_0$ remains integral over $\hat{A}$. Iterating produces a sequence $u_k \in \hat{A}$ with $v(u_k) \to \infty$ such that $a - (\sum_{k=0}^N u_k) b \in \hat{\m}^{v(a)+N+1}$ for all $N$. By completeness of $\hat{A}$, $u := \sum_{k=0}^\infty u_k \in \hat{A}$ satisfies $a = u b$, so $x = u \in \hat{A}$. Thus $\hat{A}$ is normal, and by faithful flatness of $A \to \hat{A}$, $A = \Frac(A) \cap \hat{A}$ is normal as well.
+If $\m = (0)$, then $A = \hat{A} = G(\m)$ is a field, hence a normal domain. Assume now that $\m \neq (0)$. Since $G(\m) = G(\hat{\m})$ is an integral domain and $\bigcap_{n \ge 1} \m^n = (0)$, the $\m$-adic order $v(a) := \ord(a)$ satisfies $v(ab) = v(a) + v(b)$ on $\hat{A} \setminus \{0\}$, so $\hat{A}$ (and hence $A \subseteq \hat{A}$) is an integral domain and $v$ extends to a discrete valuation on $\Frac(\hat{A})$. Let $x \in \Frac(\hat{A})$ be integral over $\hat{A}$. If $x = 0$, then $x \in \hat{A}$ trivially. Otherwise write $x = a/b$ with $a, b \in \hat{A} \setminus \{0\}$, satisfying a monic equation $x^m + c_1 x^{m-1} + \dots + c_m = 0$ with $c_i \in \hat{A}$. Setting $d := b^{m-1} \neq 0$, we have $d x^n \in \hat{A}$ for all $n \ge 0$. Also $v(x) \ge 0$ (else $m\,v(x) < \min_{1 \le i \le m}(v(c_i) + (m-i)v(x))$, impossible). In particular $v(a) \ge v(b)$, and in $\Frac(G(\m))$ the nonzero homogeneous fraction $\xi := a^*/b^*$ of degree $v(a) - v(b) \ge 0$ satisfies $d^*(a^*)^n = (d x^n)^*(b^*)^n$ (by taking initial forms in the identity $d a^n = (d x^n) b^n$ in $\hat{A}$, since $G(\m)$ is an integral domain), hence $d^* \xi^n = (d x^n)^* \in G(\m)$ for all $n \ge 0$. Because $G(\m)$ is Noetherian, the subalgebra $G(\m)[\xi] \subseteq (d^*)^{-1} G(\m)$ is a finitely generated $G(\m)$-module, so $\xi$ is integral over $G(\m)$. Since $G(\m)$ is normal, $\xi \in G(\m)$, whence $a^* = u_0^* b^*$ for some $u_0 \in \hat{A}$ of order $v(a) - v(b)$. Setting $a_1 := a - u_0 b$: if $a_1 = 0$, then $x = u_0 \in \hat{A}$ and we stop; otherwise $v(a_1) > v(a)$ while $a_1/b = x - u_0$ remains nonzero and integral over $\hat{A}$. Iterating either terminates at some $a_N = 0$ (giving $x = \sum_{k=0}^{N-1} u_k \in \hat{A}$) or produces a sequence $u_k \in \hat{A}$ with $v(u_k) \to \infty$ such that $a - (\sum_{k=0}^N u_k) b \in \hat{\m}^{v(a)+N+1}$ for all $N$. In the latter case, completeness of $\hat{A}$ gives $u := \sum_{k=0}^\infty u_k \in \hat{A}$ with $a = u b$, so $x = u \in \hat{A}$. Thus $\hat{A}$ is normal, and by faithful flatness of $A \to \hat{A}$, $A = \Frac(A) \cap \hat{A}$ is normal as well.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:main-algclosed}(a)]
@@ -345,10 +371,10 @@ Applying the associativity formula for multiplicity to the $2$-dimensional grade
 Since $e \ge 1$ and every term has $\ell_{G_P}(G_P) \ge 1$ and $e(G/P) \ge e$, dividing by $e$ forces:
 \begin{enumerate}[label=\textup{(\roman*)}]
   \item $\Min(G) = \Ass(G) = \{P\}$ consists of a single prime ideal $P$;
-  \item $\ell_{G_P}(G_P) = 1$, so $G_P$ is a field; because $\Ass(G) = \{P\}$, the localization map $G \to G_P$ is injective, forcing $P = (0)$ and hence $G$ is an integral domain;
+  \item $\ell_{G_P}(G_P) = 1$, so $G_P$ is a field; because $\Ass(G) = \{P\}$, every element outside $P$ is a non-zerodivisor on $G$, so the localization map $G \to G_P$ is injective, forcing $P = (0)$ and hence $G$ is an integral domain;
   \item $e(G) = \dim_k G_1 - 1 = e$.
 \end{enumerate}
-Proposition~\ref{prop:minimal-degree}(b) therefore yields a graded $k$-algebra isomorphism $G \cong k[X^e, X^{e-1}Y, \dots, Y^e]$. Since $k[X^e, X^{e-1}Y, \dots, Y^e]$ is a $2$-dimensional Cohen-Macaulay normal domain, it follows that $G(\m)$ is Cohen-Macaulay (hence $A$ and $\hat{A}$ are Cohen-Macaulay) and that $A$ and $\hat{A}$ are normal domains by Lemma~\ref{lem:normal-from-G}.
+Proposition~\ref{prop:minimal-degree}(b) therefore yields a graded $k$-algebra isomorphism $G \cong k[X^e, X^{e-1}Y, \dots, Y^e]$. Since $k[X^e, X^{e-1}Y, \dots, Y^e]$ is a $2$-dimensional Cohen-Macaulay normal domain in every characteristic (it is a free $k[X^e, Y^e]$-module of rank $e$, and its exponent semigroup $\{(a,b) \in \mathbb{Z}_{\ge 0}^2 : e \mid (a+b)\}$ is saturated), it follows that $G(\m)$ is Cohen-Macaulay (hence $A$ and $\hat{A}$ are Cohen-Macaulay) and that $A$ and $\hat{A}$ are normal domains by Lemma~\ref{lem:normal-from-G}.
 \end{proof}
 
 \section{Characteristic-Free Formal Rigidity of Veronese Cones}\label{sec:rigidity}
@@ -459,7 +485,7 @@ inducing the identity isomorphism $V_r \xrightarrow{\sim} G(\m)$ on associated g
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:main-algclosed}(b)]
-Assume $(A,\m)$ is an equicharacteristic Noetherian local ring of dimension $d \ge 2$ with algebraically closed residue field $k = A/\m$. By Cohen's structure theorem, the $\m$-adic completion $\hat{A}$ is a complete Noetherian local $k$-algebra with $\hat{A}/\hat{\m} = k$. If $(A,\m)$ satisfies $(\star)$, then Theorem~\ref{thm:main-algclosed}(a) gives $\dim A = 2$ and $G(\hat{\m}) = G(\m) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$ for $r = e(A) \ge 1$, whence Theorem~\ref{thm:rigidity} yields $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$. Conversely, if $\dim A = 2$ and $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some $r \ge 1$, then $G(\m) = G(\hat{\m}) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$, so $(A,\m)$ satisfies $(\star)$ by Theorem~\ref{thm:main-algclosed}(a). Finally, $A$ is regular if and only if $e(A) = 1$, i.e., $r = 1$.
+Assume $(A,\m)$ is an equicharacteristic Noetherian local ring of dimension $d \ge 2$ with algebraically closed residue field $k = A/\m$. By Cohen's structure theorem, the $\m$-adic completion $\hat{A}$ is a complete Noetherian local $k$-algebra with $\hat{A}/\hat{\m} = k$. If $(A,\m)$ satisfies $(\star)$, then Theorem~\ref{thm:main-algclosed}(a) gives $\dim A = 2$ and $G(\hat{\m}) = G(\m) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$ for $r = e(A) \ge 1$, whence Theorem~\ref{thm:rigidity} yields $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$. Conversely, if $\dim A = 2$ and $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some $r \ge 1$, then $G(\m) = G(\hat{\m}) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$, so $(A,\m)$ satisfies $(\star)$ by Theorem~\ref{thm:main-algclosed}(a). Within this classified family $\hat{A} \cong k[[X^r, \dots, Y^r]]$, $A$ is regular if and only if $\mu(\m) = r + 1 = 2$, i.e., $r = 1$.
 \end{proof}
 
 \section{Disproof of the Unqualified Conjecture: Three Sharp Counterexample Families}\label{sec:counterexamples}
@@ -468,15 +494,19 @@ We now prove Theorem~\ref{thm:counterexamples}, verifying each of the three infi
 
 \begin{proof}[Proof of Theorem~\ref{thm:counterexamples}]
 \emph{(a) Family I: Non-Cohen-Macaulay pullback domains over any non-algebraically-closed field $k$.}
-Let $L/k$ be a finite field extension of degree $m = [L : k] \ge 2$, and let $(S, \n)$ be a $2$-dimensional Noetherian local ring with residue field $S/\n = L$ satisfying $(\star)$ and $\depth S = 2$ (for instance, $S = L[[X^r, X^{r-1}Y, \dots, Y^r]]$ for any $r \ge 1$, which satisfies $(\star)$ by Theorem~\ref{thm:sufficient} and has $\depth S = 2$). By Theorem~\ref{thm:unconditional}(b), $S$ is an integral domain. Define the subring $A := k + \n \subset S$ (pullback of $k \hookrightarrow L$ along $S \twoheadrightarrow L$).
-
-First, $S$ is a finitely generated $A$-module (generated over $A$ by any $k$-basis of $L$). Since $S$ is Noetherian and finite over $A$, the Eakin-Nagata theorem \cite[Theorem~3.7]{Matsumura} implies that $A$ is Noetherian, and integrality gives $\dim A = \dim S = 2$; as a subring of the domain $S$, $A$ is an integral domain. Moreover, $\m := \n \subset A$ is the unique maximal ideal of $A$: if $a = c + u \in A \setminus \m$ with $c \in k^\times$ and $u \in \n$, then $1 + c^{-1}u \in S^\times$ has inverse of the form $1 + v$ ($v \in \n$, since it reduces to $1$ in $S/\n = L$), so $a^{-1} = c^{-1} + c^{-1}v \in k + \n = A$. Thus $(A,\m)$ is a $2$-dimensional Noetherian local integral domain with $A/\m = k$ and $\m^n = \n^n$ for all $n \ge 1$ (since $\n$ is closed under multiplication by $L$, hence by $S$). If $S$ is complete, then $A$ is closed in $S$ and $\hat{A} = \varprojlim A/\m^n = k + \n = A$ is complete.
-
-For every $n \ge 1$, $\m^n/\m^{n+1} = \n^n/\n^{n+1}$ is an $L$-vector space of dimension $\mu_S(\n^n)$, hence a $k$-vector space of dimension $\mu_A(\m^n) = m\,\mu_S(\n^n)$. Summing over $1 \le j < n$ shows $\ell_A(A/\m^n) = 1 + m(\ell_S(S/\n^n) - 1)$, whence $e(A) = m\,e(S)$. From the short exact sequence of finite $A$-modules $0 \to A \to S \to L/k \to 0$, where $\depth_A S = \depth_S S = 2$ and $L/k \cong k^{m-1}$ has nonzero finite length ($m \ge 2$), the long exact sequence of local cohomology gives $H^1_{\m}(A) \cong L/k \neq 0$, so $\depth A = 1$. Because $\depth \hat{A} = \depth A = 1$ while every Veronese ring $k[[X^s, \dots, Y^s]]$ has depth $2$, $\hat{A} \not\cong k[[X^s, \dots, Y^s]]$ for every $s \ge 1$, and $A$ is neither Cohen-Macaulay nor normal (since $2$-dimensional normal local domains are Cohen-Macaulay by Serre's criterion).
-
-We now prove that $(A,\m)$ satisfies $(\star)$ (which, together with Theorem~\ref{thm:unconditional}(c) and the general inequality $\depth G(\m) \le \depth A$, also yields $\depth G(\m) = 1$). Let $I \subseteq \m$ be any $\m$-primary ideal of $A$, and set $I' := I S \subseteq \n = \m$ (so $I'$ is both an $S$-ideal and an $A$-ideal containing $I$). Because $S = L + \n$ and $\m = \n$ satisfies $\n L = \n$, we have
+Let $L/k$ be a finite field extension of degree $m = [L : k] \ge 2$, and let $(S, \n)$ be a $2$-dimensional Noetherian local ring with canonical residue map $\pi : S \twoheadrightarrow S/\n = L$ satisfying $(\star)$ and $\depth S = 2$ (for instance, the complete subfamily $S = L[[X^r, X^{r-1}Y, \dots, Y^r]]$ for any $r \ge 1$, which satisfies $(\star)$ by Theorem~\ref{thm:sufficient} and has $\depth S = 2$, or a mixed-characteristic complete regular local ring such as $S = W(L)[[T]]$). By Theorem~\ref{thm:unconditional}(b), $S$ is an integral domain. Define the pullback subring
 \[
-  \m I = \n I = (\n L) I = \n (L I + \n I) = \n (I S) = \m I'.
+  A := \pi^{-1}(k) \subset S,
+\]
+without assuming any coefficient-field embedding $L \hookrightarrow S$ (when $S$ contains a coefficient field $L$, one has $A = k + \n$).
+
+First, choose lifts $\alpha_1 = 1, \alpha_2, \dots, \alpha_m \in S$ of a $k$-basis of $L$. For any $s \in S$, writing $\pi(s) = \sum_{i=1}^m c_i \pi(\alpha_i)$ with $c_i \in k$ and choosing lifts $a_i \in A = \pi^{-1}(k)$ of $c_i$, we have $s - \sum_{i=1}^m a_i \alpha_i \in \ker(\pi) = \n \subseteq A$, so $S = \sum_{i=1}^m A \alpha_i$ is a finitely generated $A$-module. Since $S$ is Noetherian and finite over $A$, the Eakin-Nagata theorem \cite[Theorem~3.7]{Matsumura} implies that $A$ is Noetherian, and integrality gives $\dim A = \dim S = 2$; as a subring of the domain $S$, $A$ is an integral domain. Moreover, $\m := \n = \ker(\pi) \subset A$ is the unique maximal ideal of $A$: if $a \in A \setminus \m$, then $\pi(a) \in k^\times \subset L^\times$, so $a \in S^\times$ and $\pi(a^{-1}) = \pi(a)^{-1} \in k^\times$, whence $a^{-1} \in \pi^{-1}(k) = A$. Thus $(A,\m)$ is a $2$-dimensional Noetherian local integral domain with $A/\m = k$. Because $\m = \n$ as subsets of $S$ and $\n$ is an $S$-ideal, we have $\m S = \n S = \n = \m$ and $\m^n = \n^n$ for all $n \ge 1$. When $S$ is complete, $A$ is closed in $S$ (being a union of cosets of the open ideal $\n$), so $\hat{A} = \varprojlim A/\m^n = A$ is complete.
+
+For every $n \ge 1$, $\m^n/\m^{n+1} = \n^n/\n^{n+1}$ is an $L$-vector space of dimension $\mu_S(\n^n)$, hence a $k$-vector space of dimension $\mu_A(\m^n) = m\,\mu_S(\n^n)$. Summing over $1 \le j < n$ gives $\ell_A(A/\m^n) = 1 + m(\ell_S(S/\n^n) - 1)$, whence $e(A) = m\,e(S)$. From the short exact sequence of finite $A$-modules $0 \to A \to S \to L/k \to 0$, where $\depth_A S = \depth_S S = 2$ and $L/k \cong k^{m-1}$ has nonzero finite length ($m \ge 2$), the long exact sequence of local cohomology gives $H^1_{\m}(A) \cong L/k \neq 0$, so $\depth A = 1$. Because $\depth \hat{A} = \depth A = 1$ while every Veronese ring $k[[X^s, \dots, Y^s]]$ has depth $2$, $\hat{A} \not\cong k[[X^s, \dots, Y^s]]$ for every $s \ge 1$, and $A$ is neither Cohen-Macaulay nor normal (since $2$-dimensional normal local domains are Cohen-Macaulay by Serre's criterion).
+
+We now prove that $(A,\m)$ satisfies $(\star)$. Let $I \subseteq \m$ be any $\m$-primary ideal of $A$, and set $I' := I S \subseteq \n = \m$ (so $I'$ is both an $S$-ideal and an $A$-ideal containing $I$). Using the coefficient-free identity $\m S = \n = \m$, we have
+\[
+  \m I' = \m(I S) = (\m S) I = \n I = \m I.
 \]
 Consequently, $\m I = \m I' \subseteq I \subseteq I'$, so
 \begin{equation}\label{eq:pullback-jump}
@@ -503,7 +533,7 @@ Over an algebraic closure $\overline{k}$, the smooth conic $C_{\overline{k}} \su
 \]
 Because the base-change $R^{(r)} \otimes_k \overline{k}$ is a $2$-dimensional Cohen-Macaulay normal integral domain of multiplicity $2r$ and embedding dimension $2r + 1$, faithfully flat descent along $k \hookrightarrow \overline{k}$ implies that $G(\m_{A^{(r)}}) \cong R^{(r)}$ is itself a $2$-dimensional Cohen-Macaulay normal integral domain of multiplicity $e(A^{(r)}) = 2r$ and maximal embedding dimension $\mu(\m_{A^{(r)}}) = 2r + 1$. Consequently, $A^{(r)}$ is a $2$-dimensional complete Cohen-Macaulay normal local domain (by Lemma~\ref{lem:normal-from-G}; for $r = 1$, $A^{(1)} = k[[x,y,z]]/(q)$ is a hypersurface and hence Gorenstein), and Theorem~\ref{thm:sufficient} implies that $A^{(r)}$ satisfies $(\star)$.
 
-However, $A^{(r)} \not\cong k[[X^s, X^{s-1}Y, \dots, Y^s]]$ for every $s \ge 1$. Indeed, any isomorphism $A^{(r)} \cong k[[X^s, \dots, Y^s]]$ would induce a graded $k$-algebra isomorphism $R^{(r)} \cong G(\m_{A^{(r)}}) \cong k[X^s, \dots, Y^s]$ and hence a $k$-scheme isomorphism $C \cong \Proj(R^{(r)}) \cong \Proj(k[X^s, \dots, Y^s]) \cong \mathbb{P}^1_k$, contradicting $C(k) = \emptyset$.
+However, $A^{(r)} \not\cong k[[X^s, X^{s-1}Y, \dots, Y^s]]$ as abstract rings for every $s \ge 1$. Indeed, any local-ring isomorphism $\varphi : A^{(r)} \xrightarrow{\sim} k[[X^s, \dots, Y^s]]$ induces a field automorphism $\sigma : k \xrightarrow{\sim} k$ on residue fields and a $\sigma$-semilinear graded ring isomorphism $R^{(r)} \cong G(\m_{A^{(r)}}) \xrightarrow{\sim} k[X^s, \dots, Y^s]$. Composing with the coefficientwise automorphism $\sigma^{-1}$ on $k[X^s, \dots, Y^s]$ yields a $k$-linear graded algebra isomorphism $R^{(r)} \xrightarrow{\sim} k[X^s, \dots, Y^s]$, and hence a $k$-scheme isomorphism $C \cong \Proj(R^{(r)}) \cong \Proj(k[X^s, \dots, Y^s]) \cong \mathbb{P}^1_k$, contradicting $C(k) = \emptyset$.
 
 \smallskip
 \emph{(c) Family III: Mixed-characteristic normal Cohen-Macaulay Veronese domains with $k = \overline{\mathbb{F}}_p$.}
@@ -534,23 +564,25 @@ In particular, $G(\m_{A_{p,r}})$ is a $2$-dimensional Cohen-Macaulay normal inte
 Puthenpurakal, Watanabe, and Yoshida proved in \cite[Corollary~3.5]{PWY} that $\depth G(\m) \ge 2$ implies every power $\m^\ell$ ($\ell \ge 1$) has SRP. Family~I of Theorem~\ref{thm:counterexamples}(a) shows that $\depth G(\m) \ge 2$ is not necessary even for the much stronger condition $(\star)$: for $S = L[[X^r, \dots, Y^r]]$ and $[L : k] = m \ge 2$, the ring $A = k + \n$ has $\depth A = \depth G(\m) = 1$ (with $H^1_{G_+}(G(\m)) \cong L/k$ concentrated in degree $0$), yet every $\m^n$ has SRP and indeed $(\star)$ holds.
 \end{remark}
 
-\subsection{Concrete Examples and Exact Computational Witnesses}\label{sec:tables}
+\subsection{Concrete Examples, Rank Formula, and Exact Witnesses}\label{sec:tables}
 
-To illustrate Theorems~\ref{thm:unconditional}, \ref{thm:rigidity}, and \ref{thm:counterexamples}, Tables~\ref{tab:witnesses}, \ref{tab:rigidity}, and \ref{tab:families} record exact rational and finite-field computations produced by the accompanying zero-float verification script \texttt{verify/verify\_zero\_float.py}.
+To illustrate Theorems~\ref{thm:unconditional}, \ref{thm:rigidity}, and \ref{thm:counterexamples}, Tables~\ref{tab:witnesses}, \ref{tab:rigidity}, and \ref{tab:families} record explicit witnesses and invariants.
+
+In Table~\ref{tab:witnesses}, Rows~1, 3, 4, and~6 are $2$-dimensional non-Cohen-Macaulay monomial domains (in each case, taking $(u,v; h)$ to be $(s^2, t; s)$, $(s^3, t; s)$, $(s^4, t^4; s^2 t^2)$, and $(s^2, t^2; s)$ respectively, one has $h \notin A$ while $uh, vh \in A$, so $v(uh) = u(vh) \in uA$ with $uh \notin uA$, certifying $\depth A = 1$). Rows~2 and~5 are $2$-dimensional Cohen-Macaulay non-MED domains: Row~2 is a free module of rank $4$ over $k[[s^2, t^2]]$ with basis $\{1, st, s^3, s^4 t\}$, and Row~5 is the Gorenstein hypersurface $k[[U, V, W]]/(V^3 - U^2 W)$. Rows~7 and~8 illustrate higher dimension ($3$D regular) and a $2$D normal Gorenstein rational double point ($A_2$) whose associated graded ring $k[x,y,z]/(xy)$ is not a domain.
 
 \begin{table}[htbp]
 \centering
-\caption{Explicit failure witnesses $K = (x) + \m^2$ with $\mu(K) > \mu(\m)$ in rings violating $(\star)$ (computed exactly in \texttt{verify/verify\_zero\_float.py}). Each witness guarantees, by Lemma~\ref{lem:order-bound}(a), a non-power SRP ideal $I \supseteq K$.}
+\caption{Explicit failure witnesses $K = (x) + \m^2$ with $\mu(K) > \mu(\m)$ in rings violating $(\star)$. Each witness guarantees, by Lemma~\ref{lem:order-bound}(a), a non-power SRP ideal $I \supseteq K$.}
 \label{tab:witnesses}
 \begin{tabular}{@{}lcccc@{}}
 \toprule
 Local ring $(A,\m)$ & $\dim A$, CM? & $\mu(\m)$ & Witness $x \in \m \setminus \m^2$ & $\mu((x) + \m^2)$ \\
 \midrule
 $k[[s^2, s^3, st, t]]$ & $2$, non-CM & $4$ & $st$ & $5$ \\
-$k[[s^2, st, t^2, s^3]]$ & $2$, non-CM & $4$ & $s^3$ & $6$ \\
+$k[[s^2, st, t^2, s^3]]$ & $2$, CM & $4$ & $s^3$ & $6$ \\
 $k[[s^3, s^4, s^5, st, s^2t, t]]$ & $2$, non-CM & $6$ & $s^2 t$ & $8$ \\
 $k[[s^4, s^3t, st^3, t^4]]$ (Macaulay) & $2$, non-CM & $4$ & $t^4$ & $6$ \\
-$k[[s^3, s^2t, t^3]]$ & $2$, non-CM & $3$ & $t^3$ & $4$ \\
+$k[[s^3, s^2t, t^3]]$ & $2$, CM & $3$ & $t^3$ & $4$ \\
 $k[[s^2, s^3, s^2t, t^2, t^3, st^2]]$ & $2$, non-CM & $6$ & $t^3$ & $9$ \\
 $k[[x, y, z]]$ (regular $3$D) & $3$, CM & $3$ & $x$ & $4$ \\
 $k[[x, y, z]]/(xy - z^3)$ ($A_2$) & $2$, CM & $3$ & $x$ & $4$ \\
@@ -558,9 +590,20 @@ $k[[x, y, z]]/(xy - z^3)$ ($A_2$) & $2$, CM & $3$ & $x$ & $4$ \\
 \end{tabular}
 \end{table}
 
+For Table~\ref{tab:rigidity}, let $S = k[X, Y]$, $r \ge 2$, $N \ge 2$, and $t := rN$. Define the linearized minor map
+\[
+  D_{r,N} : S_t^{r+1} \longrightarrow S_{t+r}^{\binom{r}{2}}, \qquad
+  D_{r,N}(u)_{i,j} := -\bigl(p_i u_{j+1} + p_{j+1} u_i - p_{i+1} u_j - p_j u_{i+1}\bigr)
+\]
+($0 \le i < j \le r - 1$), and define $\Syz_{r,N} \subseteq S_{t+r}^{\binom{r}{2}}$ to be the $k$-subspace of tuples $(h_{i,j})_{0 \le i < j \le r - 1}$ satisfying the compatibility equations \eqref{eq:syzygy-star} (all of $S_{t+2}$ when $r = 2$). Theorem~\ref{thm:rigidity} proves $\im(D_{r,N}) = \Syz_{r,N}$ in every characteristic. Furthermore, the exact rank is given uniformly by
+\[
+  \rank(D_{r,N}) = \dim_k \Syz_{r,N} = (r - 1)(rN + 3).
+\]
+Indeed, for $r = 2$ one has $\dim_k S_{2N+2} = 2N + 3 = (2-1)(2N+3)$. For $r \ge 3$, setting $q_i := X^{r-1-i} Y^i \in S_{r-1}$, \eqref{eq:linearize} factors $D_{r,N} = C \circ B$ through $B : S_t^{r+1} \to S_{t+1}^r$, $B(u)_i = Y u_i - X u_{i+1}$, and $C : S_{t+1}^r \to \Syz_{r,N}$, $C(v)_{i,j} = q_i v_j - q_j v_i$. Step~B shows that $B$ is surjective, and Step~A shows $\im(C) = \Syz_{r,N}$. An element $v \in \ker(C)$ satisfies $q_0 v_j = q_j v_0$ for all $j$, in particular $X^{r-1} v_{r-1} = Y^{r-1} v_0$; coprimality in $S$ yields $v_0 = X^{r-1} c$ for a unique $c \in S_{t-r+2}$, forcing $v_j = q_j c$ for all $0 \le j \le r - 1$. Thus $\dim_k \ker(C) = \dim_k S_{t-r+2} = t - r + 3$, and therefore $\rank(D_{r,N}) = \dim_k(S_{t+1}^r) - \dim_k \ker(C) = r(t + 2) - (t - r + 3) = (r - 1)(t + 3) = (r - 1)(rN + 3)$.
+
 \begin{table}[htbp]
 \centering
-\caption{Exact verification of the characteristic-free syzygy-lifting step (Theorem~\ref{thm:rigidity}) across $52$ triples $(r, N, \operatorname{char} k)$ with $\operatorname{char} k \in \{0, 2, 3, 5\}$. In every case, $\rank(D_{r,N}) = \dim_k \Syz_{r,N} = (r-1)(rN + 3)$ and the constructive UFD algorithm (Steps~A and~B) solves \eqref{eq:lift-target} identically on every basis vector of $\Syz_{r,N}$.}
+\caption{Exact rank verification of $D_{r,N} : S_{rN}^{r+1} \to \Syz_{r,N}$ across $52$ triples $(r, N, \operatorname{char} k)$ with $\operatorname{char} k \in \{0, 2, 3, 5\}$. In every case, $\rank(D_{r,N}) = \dim_k \Syz_{r,N} = (r-1)(rN + 3)$, and the constructive UFD algorithm (Steps~A and~B of Theorem~\ref{thm:rigidity}) solves \eqref{eq:lift-target} identically on every basis vector of $\Syz_{r,N}$.}
 \label{tab:rigidity}
 \begin{tabular}{@{}ccccccc@{}}
 \toprule
@@ -586,16 +629,16 @@ $6$ & $3$ & $105$ & $105$ & $105$ & $105$ & $105$ \\
 \begin{table}[htbp]
 \centering
 \footnotesize
-\setlength{\tabcolsep}{3.5pt}
-\caption{Exact invariants of representative counterexamples from Families~I, II, and III (Theorem~\ref{thm:counterexamples}), all satisfying $(\star)$ yet failing the unqualified conclusion of \cite[Conjecture~6.2]{PWY}.}
+\setlength{\tabcolsep}{3pt}
+\caption{Exact invariants of representative complete counterexamples from Families~I, II, and III (Theorem~\ref{thm:counterexamples}), all satisfying $(\star)$ yet failing the unqualified conclusion of \cite[Conjecture~6.2]{PWY}.}
 \label{tab:families}
 \begin{tabular}{@{}lcccccc@{}}
 \toprule
 Counterexample ring & Family & $\depth A$ & $e(A)$ & $\mu(\m)$ & $(H_G(1),\dots,H_G(5))$ & Obstruction \\
 \midrule
-$k + (X,Y)L[[X,Y]]$ ($[L:k]=2$) & I & $1$ & $2$ & $4$ & $(4, 6, 8, 10, 12)$ & Non-CM ($\depth = 1$) \\
-$k + \n_{L[[X^2,XY,Y^2]]}$ ($[L:k]=2$) & I & $1$ & $4$ & $6$ & $(6, 10, 14, 18, 22)$ & Non-CM ($\depth = 1$) \\
-$k + (X,Y)L[[X,Y]]$ ($[L:k]=3$) & I & $1$ & $3$ & $6$ & $(6, 9, 12, 15, 18)$ & Non-CM ($\depth = 1$) \\
+$\pi^{-1}(k) \subset L[[X,Y]]$ ($[L:k]=2$) & I & $1$ & $2$ & $4$ & $(4, 6, 8, 10, 12)$ & Non-CM ($\depth = 1$) \\
+$\pi^{-1}(k) \subset L[[X^2,XY,Y^2]]$ ($[L:k]=2$) & I & $1$ & $4$ & $6$ & $(6, 10, 14, 18, 22)$ & Non-CM ($\depth = 1$) \\
+$\pi^{-1}(k) \subset L[[X,Y]]$ ($[L:k]=3$) & I & $1$ & $3$ & $6$ & $(6, 9, 12, 15, 18)$ & Non-CM ($\depth = 1$) \\
 $\mathbb{Q}[[x,y,z]]/(x^2+y^2+z^2)$ & II ($r=1$) & $2$ & $2$ & $3$ & $(3, 5, 7, 9, 11)$ & $C(\mathbb{Q})=\emptyset$ \\
 $\widehat{(\mathbb{Q}[x,y,z]/(x^2+y^2+z^2))^{(2)}}$ & II ($r=2$) & $2$ & $4$ & $5$ & $(5, 9, 13, 17, 21)$ & $C(\mathbb{Q})=\emptyset$ \\
 $W(\overline{\mathbb{F}}_p)[[y_1,y_2]]/(py_2 - y_1^2)$ & III ($r=2$) & $2$ & $2$ & $3$ & $(3, 5, 7, 9, 11)$ & Mixed char ($0 \neq p$) \\
@@ -606,64 +649,67 @@ $A_{p,3}$ over $W(\overline{\mathbb{F}}_p)$ & III ($r=3$) & $2$ & $3$ & $4$ & $(
 
 \section{Conclusion}\label{sec:conclusion}
 
-We have completely resolved Conjecture~6.2 of Puthenpurakal, Watanabe, and Yoshida \cite{PWY}. Unconditionally (Theorem~\ref{thm:unconditional}), for any Noetherian local ring $(A,\m)$ of dimension $d \ge 2$, condition $(\star)$ forces $\dim A = 2$, analytic irreducibility ($A$ and $\hat{A}$ are domains), $\depth G(\m) \ge 1$, and $\dim_k (G(\m)/P)_1 \ge e(A) + 1$ for every $P \in \Ass(G(\m))$. Over an algebraically closed residue field $k = \overline{k}$ (with no Cohen-Macaulay or normality assumption), Theorem~\ref{thm:main-algclosed}(a) proves that $(\star)$ holds if and only if $\dim A = 2$ and $G(\m) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$ for $r = e(A) \ge 1$, and under equicharacteristic Theorem~\ref{thm:main-algclosed}(b) and Theorem~\ref{thm:rigidity} prove that $(\star)$ holds if and only if $\dim A = 2$ and $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some $r \ge 1$. Conversely, Theorem~\ref{thm:counterexamples} demonstrates that neither the algebraically closed residue-field assumption nor the equicharacteristic assumption can be dropped, via three explicit infinite counterexample families: non-Cohen-Macaulay pullback domains over every non-algebraically-closed field (Family~I), normal Cohen-Macaulay Brauer-Severi cones over pointless conics (Family~II), and mixed-characteristic normal Cohen-Macaulay Veronese domains with algebraically closed residue field $k = \overline{\mathbb{F}}_p$ (Family~III).
+We have resolved Conjecture~6.2 of Puthenpurakal, Watanabe, and Yoshida \cite{PWY}. First, Lemma~\ref{lem:equiv-readings} shows that for every Noetherian local ring $(A,\m)$ of dimension $d \ge 2$, the one-way implication (every SRP ideal is a power $\m^n$) is equivalent to the exact equality $(\star)$. Unconditionally (Theorem~\ref{thm:unconditional}), condition $(\star)$ forces $\dim A = 2$, analytic irreducibility ($A$ and $\hat{A}$ are domains), $\depth G(\m) \ge 1$, and $\dim_k (G(\m)/P)_1 \ge e(A) + 1$ for every $P \in \Ass(G(\m))$. Over an algebraically closed residue field $k = \overline{k}$ (with no Cohen-Macaulay or normality assumption), Theorem~\ref{thm:main-algclosed}(a) proves that $(\star)$ holds if and only if $\dim A = 2$ and $G(\m) \cong k[X^r, X^{r-1}Y, \dots, Y^r]$ for $r = e(A) \ge 1$, and under equicharacteristic Theorem~\ref{thm:main-algclosed}(b) and Theorem~\ref{thm:rigidity} prove that $(\star)$ holds if and only if $\dim A = 2$ and $\hat{A} \cong k[[X^r, X^{r-1}Y, \dots, Y^r]]$ for some $r \ge 1$. Conversely, Theorem~\ref{thm:counterexamples} disproves the unqualified conjecture and demonstrates that neither the algebraically closed residue-field hypothesis nor the equicharacteristic hypothesis can be omitted in this universal classification, via three infinite families of counterexamples: non-Cohen-Macaulay pullback domains $A = \pi^{-1}(k) \subset S$ over every non-algebraically-closed field (Family~I), normal Cohen-Macaulay Brauer-Severi cones over pointless conics (Family~II), and mixed-characteristic normal Cohen-Macaulay Veronese domains with algebraically closed residue field $k = \overline{\mathbb{F}}_p$ (Family~III).
 
 \appendix
 
-\section{Reproducibility, Computational Verification, and Lean~4 Audit}\label{app:repro}
+\section{Supplementary Computational Verification and Lean~4 Audit}\label{app:repro}
 
-All mathematical proofs in Sections~\ref{sec:unconditional} through~\ref{sec:counterexamples} are completely self-contained and require no external files or computer assistance. As an independent audit layer, the public MIT repository accompanying this paper,
+All mathematical proofs in Sections~\ref{sec:unconditional} through~\ref{sec:counterexamples} are complete conventional proofs requiring no computer assistance or external files. As a supplementary audit layer, the public MIT repository accompanying this paper,
 \begin{center}
 \url{https://github.com/lluiseriksson/puthenpurakal-watanabe-yoshida-strong-rees},
 \end{center}
-provides five verification artifacts whose exact scope, commands, and finite verified ranges are documented below.
+provides finite computational cross-checks (run under Python~3.12 with \texttt{sympy}, \texttt{mpmath}, and \texttt{pytest}) and a partial Lean~4.36.0 \texttt{Init}-only formalization of nine core algebraic and order-theoretic lemmas. All text files use Linux LF line endings enforced by \texttt{.gitattributes}, and file integrity is checked by \texttt{sha256sum --check SHA256SUMS} in GitHub Actions continuous integration.
 
-\subsection{Artifact Inventory and Exact Commands}
+\subsection{Artifact Inventory, Exact Commands, and Finite Verified Ranges}
 
-Table~\ref{tab:artifacts} lists each verification artifact and its exact command. All text files use Linux LF line endings enforced by \texttt{.gitattributes}, and repository integrity is checked by \texttt{sha256sum --check SHA256SUMS} in GitHub Actions continuous integration.
+Table~\ref{tab:artifacts} documents each script, its command line, and its exact finite scope. In \texttt{verify/verify\_zero\_float.py}, the AST zero-float triple $(0, 0, 0)$ counts float literals, \texttt{float}/\texttt{evalf} calls, and floating-point module imports in the script's own abstract syntax tree. The $2{,}080$ checked Veronese monomial ideals $I$ (satisfying $\m^{n+1} \subseteq I \subseteq \m^n$ for $r \in \{1,2,3,4\}$ and $n \in \{1,2,3\}$, with degree-$n$ layer size $L = rn + 1$) consist of all $2^L - 1$ nonempty subsets of the degree-$n$ layer whenever $L \le 12$ ($r = 1$: $3 + 7 + 15 = 25$; $r = 2$: $7 + 31 + 127 = 165$; $r = 3$: $15 + 127 + 1023 = 1165$; $r = 4, n \in \{1,2\}$: $31 + 511 = 542$), together with all subsets of sizes $\{1, 2, 11, 12, 13\}$ at $(r, n) = (4, 3)$ where $L = 13$:
+\[
+  \binom{13}{1} + \binom{13}{2} + \binom{13}{11} + \binom{13}{12} + \binom{13}{13} = 183, \qquad 25 + 165 + 1165 + 542 + 183 = 2{,}080.
+\]
 
 \begin{table}[htbp]
 \centering
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\caption{Independent verification artifacts, exact execution commands, and exact verified scope.}
+\caption{Supplementary verification artifacts, exact execution commands, and exact finite verified scope.}
 \label{tab:artifacts}
 \begin{tabular}{@{}l >{\raggedright\arraybackslash}p{4.6cm} >{\raggedright\arraybackslash}p{6.2cm}@{}}
 \toprule
-Artifact & Exact Command & Verified Scope \\
+Artifact & Exact Command & Exact Verified Scope \\
 \midrule
-\texttt{verify/verify\_zero\_float.py} & \texttt{python verify/verify\_zero\_float.py} & AST $(0,0,0)$ zero-float; Tables~\ref{tab:witnesses}, \ref{tab:rigidity}, and \ref{tab:families}; $2{,}080$ Veronese monomial ideals ($r=1,\dots,4$); $52$ rigidity triples $(r,N,\operatorname{char} k)$ \\
+\texttt{verify/verify\_zero\_float.py} & \texttt{python verify/verify\_zero\_float.py} & AST $(0,0,0)$ zero-float; Tables~\ref{tab:witnesses}, \ref{tab:rigidity}, and \ref{tab:families} (including CM/non-CM certificates for Table~\ref{tab:witnesses}); $2{,}080$ Veronese monomial ideals ($r=1,\dots,4$, $n=1,2,3$); $52$ rigidity triples $(r,N,\operatorname{char} k)$ \\
 \texttt{verify/hp\_check.py} & \texttt{python verify/hp\_check.py} & $60$-digit \texttt{mpmath} Hilbert series ($e=1,\dots,8$, Family~I $(m,r) \in \{2,3\}\times\{1,2,3\}$) and multiplicity asymptotics (\texttt{HP\_ALL\_PASS}) \\
-\texttt{verify/check\_tex\_parity.py} & \texttt{python verify/check\_tex\_parity.py} & Parses real cells of Tables~\ref{tab:witnesses}, \ref{tab:rigidity}, and \ref{tab:families} in \texttt{paper/main.tex} against \texttt{verify/results.json} \\
-\texttt{tests/test\_adversarial.py} & \texttt{pytest -W error -v tests/} & $6$ unit and adversarial negative controls (syzygy perturbation, non-CM rings, $\mathbb{F}_p$ conics) \\
-\texttt{lean/check\_audit.py} & \texttt{python lean/check\_audit.py} & Lean~4.36.0 \texttt{Init}-only (\texttt{-DwarningAsError=true}), $9$ theorems, axioms $\subseteq \{\mathrm{propext}, \mathrm{Quot.sound}\}$ \\
+\texttt{verify/check\_tex\_parity.py} & \texttt{python verify/check\_tex\_parity.py} & Transcription parity: parses real cells of Tables~\ref{tab:witnesses} (including CM labels), \ref{tab:rigidity}, and \ref{tab:families} in \texttt{paper/main.tex} against \texttt{verify/results.json} \\
+\texttt{tests/test\_adversarial.py} & \texttt{pytest -W error -v tests/} & $6$ unit and adversarial negative controls (AST check, syzygy perturbation, CM/non-CM monomial witnesses, $\mathbb{F}_p$ conic isotropy, $3$D regular/$A_2$, char-$2$ lifting) \\
+\texttt{lean/check\_audit.py} & \texttt{python lean/check\_audit.py} & Lean~4.36.0 \texttt{Init}-only (\texttt{-DwarningAsError=true}), $9$ theorems in Table~\ref{tab:lean}, axioms $\subseteq \{\mathrm{propext}, \mathrm{Quot.sound}\}$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \subsection{Exact Scope of the Lean~4.36.0 Formalization}
 
-The Lean~4.36.0 development in \texttt{lean/StrongRees.lean} and \texttt{lean/AuditAxioms.lean} uses only the Lean~4 \texttt{Init} prelude (zero Mathlib or external dependencies, zero \texttt{sorry}, \texttt{admit}, or \texttt{native\_decide}, and zero \texttt{Classical.choice}). Rather than formalizing general Noetherian local-ring and projective-scheme machinery, it machine-checks the nine core algebraic, order-theoretic, and combinatorial mechanisms underlying Theorems~\ref{thm:unconditional} through~\ref{thm:counterexamples}, as listed verbatim in Table~\ref{tab:lean}.
+The Lean~4.36.0 development (\texttt{StrongRees.lean} and \texttt{AuditAxioms.lean} inside \texttt{lean/}) depends only on the Lean~4 \texttt{Init} prelude (zero Mathlib or external libraries, zero \texttt{sorry}, \texttt{admit}, or \texttt{native\_decide}, and zero \texttt{Classical.choice}). This development machine-checks nine core order-theoretic, ring-theoretic, and arithmetic lemmas underlying our proofs (Table~\ref{tab:lean}). In contrast, the surrounding commutative-algebra and algebraic-geometry infrastructure in the manuscript (completion, faithful flatness, Hilbert-Samuel polynomials, associated primes, normality inheritance, curve normalization and degree-$1$ morphisms, polynomial divisibility in $k[X,Y]$, and going-up or Eisenstein integrality in Family~III) is proved in Sections~\ref{sec:unconditional} through~\ref{sec:counterexamples} and is outside the Lean~4 formalization scope.
 
 \begin{table}[htbp]
 \centering
 \footnotesize
-\setlength{\tabcolsep}{4pt}
-\caption{Verbatim inventory of all nine Lean~4.36.0 theorems verified in \texttt{StrongRees.lean} and audited in \texttt{AuditAxioms.lean}. Every theorem uses only axioms in $\{\mathrm{propext}, \mathrm{Quot.sound}\}$, with zero \texttt{Classical.choice}.}
+\setlength{\tabcolsep}{3.5pt}
+\caption{Exact inventory of all nine Lean~4.36.0 theorems in \texttt{StrongRees.lean} and audited in \texttt{AuditAxioms.lean}, with full hypotheses and audited axiom sets (all $\subseteq \{\mathrm{propext}, \mathrm{Quot.sound}\}$, zero \texttt{Classical.choice}).}
 \label{tab:lean}
-\begin{tabular}{@{}l >{\raggedright\arraybackslash}p{6.2cm} l@{}}
+\begin{tabular}{@{}l >{\raggedright\arraybackslash}p{6.6cm} l@{}}
 \toprule
-Theorem Name (\texttt{StrongRees.*}) & Mathematical Content & Audited Axioms \\
+Theorem Name (\texttt{StrongRees.*}) & Exact Formalized Statement (Hypotheses and Conclusion) & Audited Axioms \\
 \midrule
-\texttt{srp\_powers\_strict\_mono} & SRP on all $\m^n$ implies $\mu(\m^a) < \mu(\m^b)$ ($1 \le a < b$) & \texttt{[propext, Quot.sound]} \\
-\texttt{sufficient\_criterion\_star} & Abstract poset form of Theorem~\ref{thm:sufficient} ($\mu(I) \le e\ord(I)+1$) & \texttt{[propext, Quot.sound]} \\
-\texttt{pullback\_srp\_iff} & Pullback SRP equivalence (core of Theorem~\ref{thm:counterexamples}(a)) & \texttt{[]} (none) \\
-\texttt{veronese\_plucker\_syzygy\_S1} & Exact Pl\"ucker syzygy over any commutative ring & \texttt{[propext]} \\
-\texttt{veronese\_lifting\_identity} & Exact linearization identity \eqref{eq:linearize} over any ring & \texttt{[propext]} \\
-\texttt{veronese\_telescoping\_sum} & Telescoping identity for Step~B of Theorem~\ref{thm:rigidity} & \texttt{[propext]} \\
-\texttt{mixed\_char\_hankel\_minor\_vanishes} & Identical vanishing of Hankel minors (Theorem~\ref{thm:counterexamples}(c)) & \texttt{[propext, Quot.sound]} \\
-\texttt{anisotropic\_ternary\_sum\_squares} & Anisotropy of $x^2+y^2+z^2=0$ over $\mathbb{Z}$ (Theorem~\ref{thm:counterexamples}(b)) & \texttt{[propext, Quot.sound]} \\
-\texttt{hilbert\_associativity\_collapse} & Arithmetic collapse $\sum m_i d_i = e \Rightarrow [(1,e)]$ (Thm~\ref{thm:main-algclosed}(a)) & \texttt{[propext, Quot.sound]} \\
+\texttt{srp\_powers\_strict\_mono} & On any poset $(\alpha, \le, \mu)$ with strictly nested chain $\mathrm{pow}(n+1) < \mathrm{pow}(n)$ ($n \ge 1$) where every $\mathrm{pow}(n)$ has SRP: $1 \le a < b \implies \mu(\mathrm{pow}(a)) < \mu(\mathrm{pow}(b))$. & \texttt{[propext, Quot.sound]} \\
+\texttt{sufficient\_criterion\_star} & On $(\alpha, \le, \mu)$ with decidable equality, $e \ge 1$, $\mu(\mathrm{pow}(n)) = en+1$, $I \le \mathrm{pow}(\ord I)$, $\mu(I) \le e\ord(I)+1$, and every $J > \mathrm{pow}(n)$ having $\mu(J)=1$ or $1 \le \ord(J) < n$: $\mathrm{HasSRP}(I) \iff \exists n \ge 1,\, I = \mathrm{pow}(n)$. & \texttt{[propext, Quot.sound]} \\
+\texttt{pullback\_srp\_iff} & For an antisymmetric poset $(\alpha, \le)$ with decidable equality, monotone idempotent closure $I \le \mathrm{ext}(I)$, strict jump $I \neq \mathrm{ext}(I) \Rightarrow \mu_A(I) < \mu_A(\mathrm{ext}(I))$, $\mu_A(I) \le \mu_A(\mathrm{ext}(I))$, and scaling $\mu_A(J) = m\,\mu_S(J)$ ($m \ge 1$) on fixed points: $\mathrm{HasSRP}_A(I) \iff (\mathrm{ext}(I) = I \land \mathrm{HasSRP}_S(I))$. & \texttt{[]} (none) \\
+\texttt{veronese\_plucker\_syzygy\_S1} & Over any commutative ring $R$ (custom \texttt{CommRing} class): $a_\ell(a_i b_j - b_i a_j) - a_j(a_i b_\ell - b_i a_\ell) + a_i(a_j b_\ell - b_j a_\ell) = 0$. & \texttt{[propext]} \\
+\texttt{veronese\_lifting\_identity} & Over any commutative ring $R$, assuming $X p_i' = Y p_i$ and $X p_j' = Y p_j$: $X(p_i u_j' + p_j' u_i - p_i' u_j - p_j u_i') = p_j(Y u_i - X u_i') - p_i(Y u_j - X u_j')$. & \texttt{[propext]} \\
+\texttt{veronese\_telescoping\_sum} & Over any commutative ring $R$, for all $r \ge 1$ and any $u : \mathbb{N} \to R$: $\sum_{i=0}^{r-1} X^i Y^{r-1-i}(Y u_i - X u_{i+1}) = Y^r u_0 - X^r u_r$ (via recursive \texttt{telescopeSum}). & \texttt{[propext]} \\
+\texttt{mixed\_char\_hankel\_minor\_vanishes} & Over any commutative ring $R$, for $r \ge 1$ and $i, j < r$: $(u^{r-i} T^i)(u^{r-j-1} T^{j+1}) - (u^{r-i-1} T^{i+1})(u^{r-j} T^j) = 0$. & \texttt{[propext, Quot.sound]} \\
+\texttt{anisotropic\_ternary\_sum\_squares} & For all $x, y, z \in \mathbb{Z}$: $x^2 + y^2 + z^2 = 0 \implies x = 0 \land y = 0 \land z = 0$. & \texttt{[propext, Quot.sound]} \\
+\texttt{hilbert\_associativity\_collapse} & For $e \ge 1$ and a list $L$ of pairs $(m_i, d_i) \in \mathbb{N}^2$ with $m_i \ge 1$ and $d_i \ge e$ for all $(m_i, d_i) \in L$: $\sum_{(m_i, d_i) \in L} m_i d_i = e \implies L = [(1, e)]$. & \texttt{[propext, Quot.sound]} \\
 \bottomrule
 \end{tabular}
 \end{table}
